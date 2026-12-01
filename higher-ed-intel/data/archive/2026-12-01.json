@@ -1,0 +1,286 @@
+{
+  "schema_version": "6.2",
+  "product": "Higher-Ed Intelligence Brief",
+  "focus": [
+    "Massachusetts higher education",
+    "Community colleges",
+    "Academic Advising research and practice",
+    "Early College and dual enrollment",
+    "Transfer",
+    "Student success",
+    "Affordability",
+    "Workforce policy",
+    "Governance and leadership",
+    "Practical AI in teaching/advising"
+  ],
+  "cadence": "Monday / Wednesday / Friday",
+  "generated_at": "2026-12-01 03:44 ET",
+  "cycle_date": "2026-12-01",
+  "week_of": "2026-11-30",
+  "freshness": {
+    "cycle_date": "2026-12-01",
+    "days_lookback": 5,
+    "cutoff": "2026-11-26 03:44 ET",
+    "new_count": 4,
+    "updated_count": 0
+  },
+  "sections": [
+    "developments_worth_watching",
+    "pattern_im_seeing",
+    "draft_linkedin_briefs_for_editing",
+    "watch_list",
+    "archive"
+  ],
+  "top_signals": [
+    {
+      "id": "60f5c152ad3fdef0",
+      "headline": "If the bachelor’s degree is 90 credits, what happens to 2+2?",
+      "source": "Community College Daily",
+      "date": "2026-11-30",
+      "summary": "For decades, community colleges have made students a simple promise. Two years here, two years at a university, and you have a bachelor’s degree. That “2+2” promise is being rewritten. In a growing number of...",
+      "observation": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
+      "why_it_matters": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
+      "url": "https://www.ccdaily.com/2026/11/if-the-bachelors-degree-is-90-credits-what-happens-to-22/?utm_source=rss&utm_medium=rss&utm_campaign=if-the-bachelors-degree-is-90-credits-what-happens-to-22",
+      "labels": [
+        "NEW",
+        "COMMUNITY COLLEGE"
+      ],
+      "score": 27,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    },
+    {
+      "id": "b3656f0ec3d52d22",
+      "headline": "Put your cohort default rate data to work before draft rates arrive",
+      "source": "Community College Daily",
+      "date": "2026-11-29",
+      "summary": "When your college’s next cohort default rate arrives, will it confirm what you already know — or raise questions you aren’t prepared to answer? For community college leaders, understanding repayment risk starts before a draft...",
+      "observation": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
+      "why_it_matters": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
+      "url": "https://www.ccdaily.com/2026/11/put-your-cohort-default-rate-data-to-work-before-draft-rates-arrive/?utm_source=rss&utm_medium=rss&utm_campaign=put-your-cohort-default-rate-data-to-work-before-draft-rates-arrive",
+      "labels": [
+        "NEW",
+        "COMMUNITY COLLEGE"
+      ],
+      "score": 27,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    },
+    {
+      "id": "9b24075b5c22c925",
+      "headline": "Making Career Readiness a Shared Responsibility",
+      "source": "Inside Higher Ed",
+      "date": "2026-11-30",
+      "summary": "Making Career Readiness a Shared Responsibility Joshua.Bay Mon, 11/30/2026 - 03:00 AM Maryville College’s career center director discusses how embedding career development into the curriculum can expand access and support student success. Byline(s) Joshua Bay",
+      "observation": "The part that caught my attention is the operational burden. Student success work does not scale by aspiration alone.",
+      "why_it_matters": "The part that caught my attention is the operational burden. Student success work does not scale by aspiration alone.",
+      "url": "https://www.insidehighered.com/news/student-success/life-after-college/2026/11/30/making-career-readiness-shared-responsibility",
+      "labels": [
+        "NEW",
+        "STUDENT SUCCESS"
+      ],
+      "score": 20,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    },
+    {
+      "id": "67fdf8a53cd3d3c0",
+      "headline": "Cybersecurity incidents expose College Board, Turnitin user data",
+      "source": "Higher Ed Dive",
+      "date": "2026-11-30",
+      "summary": "In separate incidents, unauthorized actors accessed College Board’s financial aid applications system and Turnitin’s plagiarism detectors.",
+      "observation": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
+      "why_it_matters": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
+      "url": "https://www.highereddive.com/news/cybersecurity-incidents-expose-college-board-turnitin-user-data/875934/",
+      "labels": [
+        "NEW",
+        "AFFORDABILITY"
+      ],
+      "score": 18,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    }
+  ],
+  "research_context": [],
+  "priority_coverage": {
+    "ADVISING": 0,
+    "EARLY COLLEGE": 0
+  },
+  "pattern_this_cycle": "The useful signal this cycle is not a single dramatic announcement, but the accumulation of pressure on colleges to adapt without much spare capacity.",
+  "why_this_matters_now": "The useful signal this cycle is not a single dramatic announcement, but the accumulation of pressure on colleges to adapt without much spare capacity.",
+  "linkedin_angles": [
+    {
+      "hook": "If the bachelor’s degree is 90 credits, what happens to 2+2?",
+      "angle": "Best post opportunity this cycle",
+      "draft": "If the bachelor’s degree is 90 credits, what happens to 2+2?\n\nFor decades, community colleges have made students a simple promise. Two years here, two years at a university, and you have a bachelor’s degree. That “2+2” promise is being rewritten. In a growing number of...\n\nThis seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.\n\nFor community colleges, the question is whether the implementation capacity matches the ambition.\n\nSource: https://www.ccdaily.com/2026/11/if-the-bachelors-degree-is-90-credits-what-happens-to-22/?utm_source=rss&utm_medium=rss&utm_campaign=if-the-bachelors-degree-is-90-credits-what-happens-to-22"
+    }
+  ],
+  "watch_list": [
+    {
+      "id": "10777054b7954f31",
+      "headline": "Making college possible before high school",
+      "source": "Community College Daily",
+      "date": "2026-11-29",
+      "url": "https://www.ccdaily.com/2026/11/making-college-possible-before-high-school/?utm_source=rss&utm_medium=rss&utm_campaign=making-college-possible-before-high-school",
+      "labels": [
+        "COMMUNITY COLLEGE",
+        "AFFORDABILITY"
+      ],
+      "score": 23
+    },
+    {
+      "id": "f0e82b28f9898e40",
+      "headline": "Promise programs broaden focus to student success",
+      "source": "Community College Daily",
+      "date": "2026-11-29",
+      "url": "https://www.ccdaily.com/2026/11/promise-programs-broaden-focus-to-student-success-workforce-outcomes/?utm_source=rss&utm_medium=rss&utm_campaign=promise-programs-broaden-focus-to-student-success-workforce-outcomes",
+      "labels": [
+        "AFFORDABILITY",
+        "STUDENT SUCCESS"
+      ],
+      "score": 16
+    },
+    {
+      "id": "0c8985f9703fe533",
+      "headline": "College Board Investigates AI Hack",
+      "source": "Inside Higher Ed",
+      "date": "2026-11-30",
+      "url": "https://www.insidehighered.com/news/quick-takes/2026/11/30/college-board-investigates-ai-hack",
+      "labels": [],
+      "score": 14
+    },
+    {
+      "id": "2b0c3353c5de76e7",
+      "headline": "Strike Up the Band",
+      "source": "Inside Higher Ed",
+      "date": "2026-11-30",
+      "url": "https://www.insidehighered.com/news/students/academics/2026/11/30/suny-old-westbury-and-other-schools-build-performing-arts",
+      "labels": [],
+      "score": 14
+    }
+  ],
+  "archive": [
+    {
+      "label": "Cycle 2026-12-01",
+      "url": "data/archive/2026-12-01.json"
+    },
+    {
+      "label": "Cycle 2026-11-27",
+      "url": "data/archive/2026-11-27.json"
+    },
+    {
+      "label": "Cycle 2026-11-25",
+      "url": "data/archive/2026-11-25.json"
+    },
+    {
+      "label": "Cycle 2026-11-23",
+      "url": "data/archive/2026-11-23.json"
+    },
+    {
+      "label": "Cycle 2026-11-20",
+      "url": "data/archive/2026-11-20.json"
+    },
+    {
+      "label": "Cycle 2026-11-18",
+      "url": "data/archive/2026-11-18.json"
+    },
+    {
+      "label": "Cycle 2026-11-16",
+      "url": "data/archive/2026-11-16.json"
+    },
+    {
+      "label": "Cycle 2026-11-13",
+      "url": "data/archive/2026-11-13.json"
+    },
+    {
+      "label": "Cycle 2026-11-11",
+      "url": "data/archive/2026-11-11.json"
+    },
+    {
+      "label": "Cycle 2026-11-09",
+      "url": "data/archive/2026-11-09.json"
+    },
+    {
+      "label": "Cycle 2026-11-06",
+      "url": "data/archive/2026-11-06.json"
+    },
+    {
+      "label": "Cycle 2026-11-04",
+      "url": "data/archive/2026-11-04.json"
+    },
+    {
+      "label": "Cycle 2026-11-02",
+      "url": "data/archive/2026-11-02.json"
+    },
+    {
+      "label": "Cycle 2026-10-30",
+      "url": "data/archive/2026-10-30.json"
+    },
+    {
+      "label": "Cycle 2026-10-28",
+      "url": "data/archive/2026-10-28.json"
+    },
+    {
+      "label": "Cycle 2026-10-26",
+      "url": "data/archive/2026-10-26.json"
+    },
+    {
+      "label": "Cycle 2026-10-23",
+      "url": "data/archive/2026-10-23.json"
+    },
+    {
+      "label": "Cycle 2026-10-21",
+      "url": "data/archive/2026-10-21.json"
+    },
+    {
+      "label": "Cycle 2026-10-19",
+      "url": "data/archive/2026-10-19.json"
+    },
+    {
+      "label": "Cycle 2026-10-16",
+      "url": "data/archive/2026-10-16.json"
+    },
+    {
+      "label": "Cycle 2026-10-14",
+      "url": "data/archive/2026-10-14.json"
+    }
+  ],
+  "items_considered": 16,
+  "feed_errors": [
+    "Inside Higher Ed: <unknown>:101:73: undefined entity",
+    "EDUCAUSE Student Success: <unknown>:2:1326: not well-formed (invalid token)",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Applying-Career-and-Identity-Development-Theories-in-Advising",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Connectivism-A-Learning-Theory-for-Todays-Academic-Advising",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Intrusive-Advising-101-How-to-be-Intrusive-Without-Intruding",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Intrusive-Advising",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Key-Theories-of-Lev-Vygotsky-and-John-Dewey-Implications-for-Academic-Advising-Theory",
+    "CCRC Advising and Student Supports: no exact publication date: https://ccrc.tc.columbia.edu/publications/advising-student-supports-community-colleges.html",
+    "Massachusetts DESE Announcements: https://www.mass.gov/news/healey-driscoll-administration-announces-historic-early-college-expansion-creating-nearly-1700-additional-seats-for-high-school-students: robots.txt unavailable; monitoring skipped",
+    "Massachusetts DESE Announcements: https://www.mass.gov/news/healey-driscoll-administration-awards-82-million-to-expand-early-college-programs-across-massachusetts: robots.txt disallows this resource",
+    "Massachusetts DESE Announcements: https://www.mass.gov/news/governor-healey-sets-goal-of-enrolling-100000-early-college-students-by-2036: robots.txt disallows this resource",
+    "Massachusetts DESE Early College: no matching publication links in accessible HTML",
+    "Massachusetts DHE News Releases: no matching publication links in accessible HTML",
+    "Massachusetts DHE Early College: no matching publication links in accessible HTML",
+    "MassINC Early College Research and Policy: no matching publication links in accessible HTML"
+  ],
+  "site": {
+    "public_base_url": "https://merder.org/higher-ed-intel/",
+    "title": "Massachusetts Higher-Ed Intelligence Brief"
+  }
+}
