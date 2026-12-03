@@ -1,0 +1,316 @@
+{
+  "schema_version": "6.2",
+  "product": "Higher-Ed Intelligence Brief",
+  "focus": [
+    "Massachusetts higher education",
+    "Community colleges",
+    "Academic Advising research and practice",
+    "Early College and dual enrollment",
+    "Transfer",
+    "Student success",
+    "Affordability",
+    "Workforce policy",
+    "Governance and leadership",
+    "Practical AI in teaching/advising"
+  ],
+  "cadence": "Monday / Wednesday / Friday",
+  "generated_at": "2026-12-03 14:58 ET",
+  "cycle_date": "2026-12-03",
+  "week_of": "2026-11-30",
+  "freshness": {
+    "cycle_date": "2026-12-03",
+    "days_lookback": 5,
+    "cutoff": "2026-11-28 14:58 ET",
+    "new_count": 5,
+    "updated_count": 0
+  },
+  "sections": [
+    "developments_worth_watching",
+    "pattern_im_seeing",
+    "draft_linkedin_briefs_for_editing",
+    "watch_list",
+    "archive"
+  ],
+  "top_signals": [
+    {
+      "id": "f942ef1c9fa8c1a7",
+      "headline": "Community college AI strategy needs owners, not just champions",
+      "source": "Community College Daily",
+      "date": "2026-12-02",
+      "summary": "A few months ago, a president shared a story with us that is becoming increasingly common in our work with community colleges: a vendor demoed new financial aid automations to a room full of financial...",
+      "observation": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "why_it_matters": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "url": "https://www.ccdaily.com/2026/12/community-college-ai-strategy-needs-owners-not-just-champions/?utm_source=rss&utm_medium=rss&utm_campaign=community-college-ai-strategy-needs-owners-not-just-champions",
+      "labels": [
+        "NEW",
+        "COMMUNITY COLLEGE",
+        "AFFORDABILITY",
+        "GOVERNANCE",
+        "LEADERSHIP"
+      ],
+      "score": 51,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    },
+    {
+      "id": "517f719649b481e1",
+      "headline": "Pollard: Community colleges must drive civic vitality",
+      "source": "Community College Daily",
+      "date": "2026-12-02",
+      "summary": "Community colleges have long emphasized access, affordability and workforce preparation. But according to DeRionne Pollard, president and CEO of the American Association of Community Colleges (AACC), those strengths alone no longer capture their full role...",
+      "observation": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "why_it_matters": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "url": "https://www.ccdaily.com/2026/12/pollard-community-colleges-must-drive-civic-vitality/?utm_source=rss&utm_medium=rss&utm_campaign=pollard-community-colleges-must-drive-civic-vitality",
+      "labels": [
+        "NEW",
+        "COMMUNITY COLLEGE",
+        "WORKFORCE",
+        "AFFORDABILITY",
+        "GOVERNANCE",
+        "LEADERSHIP"
+      ],
+      "score": 49,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    },
+    {
+      "id": "7125df0f570092a0",
+      "headline": "Mansfield closure opposed by employee and student assembly",
+      "source": "Higher Ed Dive",
+      "date": "2026-12-02",
+      "summary": "The governance body’s resolutions say closing the Commonwealth University of Pennsylvania campus would hamper regional relationships and public trust.",
+      "observation": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "why_it_matters": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "url": "https://www.highereddive.com/news/mansfield-closure-opposed-by-employee-and-student-assembly/876222/",
+      "labels": [
+        "NEW",
+        "GOVERNANCE"
+      ],
+      "score": 27,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    },
+    {
+      "id": "d99220e9254a1aaf",
+      "headline": "LSU president threatens legal action if SEC expels the university",
+      "source": "Higher Ed Dive",
+      "date": "2026-12-01",
+      "summary": "The athletic conference plans to vote on whether to kick out Louisiana State University after it played a former basketball pro.",
+      "observation": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "why_it_matters": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "url": "https://www.highereddive.com/news/lsu-president-threatens-legal-action-if-sec-expels-the-university/876082/",
+      "labels": [
+        "NEW",
+        "GOVERNANCE",
+        "LEADERSHIP"
+      ],
+      "score": 26,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    },
+    {
+      "id": "0b7b102863788364",
+      "headline": "Unmanageable Workloads Push Faculty Toward AI Use, Report Finds",
+      "source": "Inside Higher Ed",
+      "date": "2026-12-03",
+      "summary": "Unmanageable Workloads Push Faculty Toward AI Use, Report Finds Emma Whitford Thu, 12/03/2026 - 03:00 AM A new report from the American Association of University Professors highlights the ways faculty members use artificial intelligence, and the many reasons they don’t. Byline(s) Emma Whitford Unmanageable Workloads Push Faculty Toward AI Use, Report Finds Emma Whitford Thu, 12/03/2026 - 03:00 AM A new report from...",
+      "observation": "The AI conversation is starting to move from novelty toward implementation: governance, training, workload, equity, and the points where human judgment still matters.",
+      "why_it_matters": "The AI conversation is starting to move from novelty toward implementation: governance, training, workload, equity, and the points where human judgment still matters.",
+      "url": "https://www.insidehighered.com/news/faculty/teaching/2026/12/03/unmanageable-workloads-push-faculty-toward-ai-use",
+      "labels": [
+        "NEW",
+        "AI"
+      ],
+      "score": 22,
+      "evidence": {
+        "findings": [
+          "Unmanageable Workloads Push Faculty Toward AI Use, Report Finds Emma Whitford Thu, 12/03/2026 - 03:00 AM A new report from the American Association of University Professors highlights the ways faculty members use artificial intelligence, and the many reasons they don’t.",
+          "Byline(s) Emma Whitford Unmanageable Workloads Push Faculty Toward AI Use, Report Finds Emma Whitford Thu, 12/03/2026 - 03:00 AM A new report from..."
+        ],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    }
+  ],
+  "research_context": [],
+  "priority_coverage": {
+    "ADVISING": 0,
+    "EARLY COLLEGE": 0
+  },
+  "pattern_this_cycle": "The most interesting thread this cycle is governance: how decisions get made, who gets heard, and how institutional authority is being tested.",
+  "why_this_matters_now": "The most interesting thread this cycle is governance: how decisions get made, who gets heard, and how institutional authority is being tested.",
+  "linkedin_angles": [
+    {
+      "hook": "Community college AI strategy needs owners, not just champions",
+      "angle": "Best post opportunity this cycle",
+      "draft": "Community college AI strategy needs owners, not just champions\n\nA few months ago, a president shared a story with us that is becoming increasingly common in our work with community colleges: a vendor demoed new financial aid automations to a room full of financial...\n\nThe larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.\n\nFor community colleges, the question is whether the implementation capacity matches the ambition.\n\nSource: https://www.ccdaily.com/2026/12/community-college-ai-strategy-needs-owners-not-just-champions/?utm_source=rss&utm_medium=rss&utm_campaign=community-college-ai-strategy-needs-owners-not-just-champions"
+    }
+  ],
+  "watch_list": [
+    {
+      "id": "503fa105cdb031c8",
+      "headline": "Snapshots",
+      "source": "Community College Daily",
+      "date": "2026-12-02",
+      "url": "https://www.ccdaily.com/2026/12/snapshots-109/?utm_source=rss&utm_medium=rss&utm_campaign=snapshots-109",
+      "labels": [
+        "COMMUNITY COLLEGE",
+        "WORKFORCE"
+      ],
+      "score": 33
+    },
+    {
+      "id": "6fb653e7fe553294",
+      "headline": "S&P keeps negative outlook for nonprofit colleges in 2027",
+      "source": "Higher Ed Dive",
+      "date": "2026-12-02",
+      "url": "https://www.highereddive.com/news/sp-keeps-negative-outlook-for-nonprofit-colleges-in-2027/876219/",
+      "labels": [
+        "POLICY"
+      ],
+      "score": 18
+    },
+    {
+      "id": "27c30d4c5a283702",
+      "headline": "The State of the College Student Experience",
+      "source": "Inside Higher Ed",
+      "date": "2026-12-03",
+      "url": "https://www.insidehighered.com/news/student-success/academic-life/2026/12/03/state-college-student-experience",
+      "labels": [],
+      "score": 14
+    },
+    {
+      "id": "d2eb3b31ca4c3f60",
+      "headline": "What Next for a Shrinking Sector?",
+      "source": "Inside Higher Ed",
+      "date": "2026-12-03",
+      "url": "https://www.insidehighered.com/opinion/columns/editors-note/2026/12/03/what-next-shrinking-sector",
+      "labels": [],
+      "score": 14
+    }
+  ],
+  "archive": [
+    {
+      "label": "Cycle 2026-12-03",
+      "url": "data/archive/2026-12-03.json"
+    },
+    {
+      "label": "Cycle 2026-12-01",
+      "url": "data/archive/2026-12-01.json"
+    },
+    {
+      "label": "Cycle 2026-11-27",
+      "url": "data/archive/2026-11-27.json"
+    },
+    {
+      "label": "Cycle 2026-11-25",
+      "url": "data/archive/2026-11-25.json"
+    },
+    {
+      "label": "Cycle 2026-11-23",
+      "url": "data/archive/2026-11-23.json"
+    },
+    {
+      "label": "Cycle 2026-11-20",
+      "url": "data/archive/2026-11-20.json"
+    },
+    {
+      "label": "Cycle 2026-11-18",
+      "url": "data/archive/2026-11-18.json"
+    },
+    {
+      "label": "Cycle 2026-11-16",
+      "url": "data/archive/2026-11-16.json"
+    },
+    {
+      "label": "Cycle 2026-11-13",
+      "url": "data/archive/2026-11-13.json"
+    },
+    {
+      "label": "Cycle 2026-11-11",
+      "url": "data/archive/2026-11-11.json"
+    },
+    {
+      "label": "Cycle 2026-11-09",
+      "url": "data/archive/2026-11-09.json"
+    },
+    {
+      "label": "Cycle 2026-11-06",
+      "url": "data/archive/2026-11-06.json"
+    },
+    {
+      "label": "Cycle 2026-11-04",
+      "url": "data/archive/2026-11-04.json"
+    },
+    {
+      "label": "Cycle 2026-11-02",
+      "url": "data/archive/2026-11-02.json"
+    },
+    {
+      "label": "Cycle 2026-10-30",
+      "url": "data/archive/2026-10-30.json"
+    },
+    {
+      "label": "Cycle 2026-10-28",
+      "url": "data/archive/2026-10-28.json"
+    },
+    {
+      "label": "Cycle 2026-10-26",
+      "url": "data/archive/2026-10-26.json"
+    },
+    {
+      "label": "Cycle 2026-10-23",
+      "url": "data/archive/2026-10-23.json"
+    },
+    {
+      "label": "Cycle 2026-10-21",
+      "url": "data/archive/2026-10-21.json"
+    },
+    {
+      "label": "Cycle 2026-10-19",
+      "url": "data/archive/2026-10-19.json"
+    },
+    {
+      "label": "Cycle 2026-10-16",
+      "url": "data/archive/2026-10-16.json"
+    }
+  ],
+  "items_considered": 17,
+  "feed_errors": [
+    "EDUCAUSE Student Success: <unknown>:2:1326: not well-formed (invalid token)",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Applying-Career-and-Identity-Development-Theories-in-Advising",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Connectivism-A-Learning-Theory-for-Todays-Academic-Advising",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Intrusive-Advising-101-How-to-be-Intrusive-Without-Intruding",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Intrusive-Advising",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Key-Theories-of-Lev-Vygotsky-and-John-Dewey-Implications-for-Academic-Advising-Theory",
+    "CCRC Advising and Student Supports: no exact publication date: https://ccrc.tc.columbia.edu/publications/advising-student-supports-community-colleges.html",
+    "Massachusetts DESE Announcements: https://www.mass.gov/news/healey-driscoll-administration-announces-historic-early-college-expansion-creating-nearly-1700-additional-seats-for-high-school-students: robots.txt unavailable; monitoring skipped",
+    "Massachusetts DESE Announcements: https://www.mass.gov/news/healey-driscoll-administration-awards-82-million-to-expand-early-college-programs-across-massachusetts: robots.txt disallows this resource",
+    "Massachusetts DESE Announcements: https://www.mass.gov/news/governor-healey-sets-goal-of-enrolling-100000-early-college-students-by-2036: robots.txt disallows this resource",
+    "Massachusetts DESE Early College: no matching publication links in accessible HTML",
+    "Massachusetts DHE News Releases: no matching publication links in accessible HTML",
+    "Massachusetts DHE Early College: no matching publication links in accessible HTML",
+    "MassINC Early College Research and Policy: no matching publication links in accessible HTML"
+  ],
+  "site": {
+    "public_base_url": "https://merder.org/higher-ed-intel/",
+    "title": "Massachusetts Higher-Ed Intelligence Brief"
+  }
+}

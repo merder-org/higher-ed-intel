@@ -14,14 +14,14 @@
     "Practical AI in teaching/advising"
   ],
   "cadence": "Monday / Wednesday / Friday",
-  "generated_at": "2026-12-01 03:44 ET",
-  "cycle_date": "2026-12-01",
+  "generated_at": "2026-12-03 14:58 ET",
+  "cycle_date": "2026-12-03",
   "week_of": "2026-11-30",
   "freshness": {
-    "cycle_date": "2026-12-01",
+    "cycle_date": "2026-12-03",
     "days_lookback": 5,
-    "cutoff": "2026-11-26 03:44 ET",
-    "new_count": 4,
+    "cutoff": "2026-11-28 14:58 ET",
+    "new_count": 5,
     "updated_count": 0
   },
   "sections": [
@@ -33,19 +33,22 @@
   ],
   "top_signals": [
     {
-      "id": "60f5c152ad3fdef0",
-      "headline": "If the bachelor’s degree is 90 credits, what happens to 2+2?",
+      "id": "f942ef1c9fa8c1a7",
+      "headline": "Community college AI strategy needs owners, not just champions",
       "source": "Community College Daily",
-      "date": "2026-11-30",
-      "summary": "For decades, community colleges have made students a simple promise. Two years here, two years at a university, and you have a bachelor’s degree. That “2+2” promise is being rewritten. In a growing number of...",
-      "observation": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
-      "why_it_matters": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
-      "url": "https://www.ccdaily.com/2026/11/if-the-bachelors-degree-is-90-credits-what-happens-to-22/?utm_source=rss&utm_medium=rss&utm_campaign=if-the-bachelors-degree-is-90-credits-what-happens-to-22",
+      "date": "2026-12-02",
+      "summary": "A few months ago, a president shared a story with us that is becoming increasingly common in our work with community colleges: a vendor demoed new financial aid automations to a room full of financial...",
+      "observation": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "why_it_matters": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "url": "https://www.ccdaily.com/2026/12/community-college-ai-strategy-needs-owners-not-just-champions/?utm_source=rss&utm_medium=rss&utm_campaign=community-college-ai-strategy-needs-owners-not-just-champions",
       "labels": [
         "NEW",
-        "COMMUNITY COLLEGE"
+        "COMMUNITY COLLEGE",
+        "AFFORDABILITY",
+        "GOVERNANCE",
+        "LEADERSHIP"
       ],
-      "score": 27,
+      "score": 51,
       "evidence": {
         "findings": [],
         "methods": [],
@@ -54,19 +57,23 @@
       "retrieval_method": "rss"
     },
     {
-      "id": "b3656f0ec3d52d22",
-      "headline": "Put your cohort default rate data to work before draft rates arrive",
+      "id": "517f719649b481e1",
+      "headline": "Pollard: Community colleges must drive civic vitality",
       "source": "Community College Daily",
-      "date": "2026-11-29",
-      "summary": "When your college’s next cohort default rate arrives, will it confirm what you already know — or raise questions you aren’t prepared to answer? For community college leaders, understanding repayment risk starts before a draft...",
-      "observation": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
-      "why_it_matters": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
-      "url": "https://www.ccdaily.com/2026/11/put-your-cohort-default-rate-data-to-work-before-draft-rates-arrive/?utm_source=rss&utm_medium=rss&utm_campaign=put-your-cohort-default-rate-data-to-work-before-draft-rates-arrive",
+      "date": "2026-12-02",
+      "summary": "Community colleges have long emphasized access, affordability and workforce preparation. But according to DeRionne Pollard, president and CEO of the American Association of Community Colleges (AACC), those strengths alone no longer capture their full role...",
+      "observation": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "why_it_matters": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "url": "https://www.ccdaily.com/2026/12/pollard-community-colleges-must-drive-civic-vitality/?utm_source=rss&utm_medium=rss&utm_campaign=pollard-community-colleges-must-drive-civic-vitality",
       "labels": [
         "NEW",
-        "COMMUNITY COLLEGE"
+        "COMMUNITY COLLEGE",
+        "WORKFORCE",
+        "AFFORDABILITY",
+        "GOVERNANCE",
+        "LEADERSHIP"
       ],
-      "score": 27,
+      "score": 49,
       "evidence": {
         "findings": [],
         "methods": [],
@@ -75,42 +82,67 @@
       "retrieval_method": "rss"
     },
     {
-      "id": "9b24075b5c22c925",
-      "headline": "Making Career Readiness a Shared Responsibility",
-      "source": "Inside Higher Ed",
-      "date": "2026-11-30",
-      "summary": "Making Career Readiness a Shared Responsibility Joshua.Bay Mon, 11/30/2026 - 03:00 AM Maryville College’s career center director discusses how embedding career development into the curriculum can expand access and support student success. Byline(s) Joshua Bay",
-      "observation": "The part that caught my attention is the operational burden. Student success work does not scale by aspiration alone.",
-      "why_it_matters": "The part that caught my attention is the operational burden. Student success work does not scale by aspiration alone.",
-      "url": "https://www.insidehighered.com/news/student-success/life-after-college/2026/11/30/making-career-readiness-shared-responsibility",
-      "labels": [
-        "NEW",
-        "STUDENT SUCCESS"
-      ],
-      "score": 20,
-      "evidence": {
-        "findings": [],
-        "methods": [],
-        "limitations": []
-      },
-      "retrieval_method": "rss"
-    },
-    {
-      "id": "67fdf8a53cd3d3c0",
-      "headline": "Cybersecurity incidents expose College Board, Turnitin user data",
+      "id": "7125df0f570092a0",
+      "headline": "Mansfield closure opposed by employee and student assembly",
       "source": "Higher Ed Dive",
-      "date": "2026-11-30",
-      "summary": "In separate incidents, unauthorized actors accessed College Board’s financial aid applications system and Turnitin’s plagiarism detectors.",
-      "observation": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
-      "why_it_matters": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
-      "url": "https://www.highereddive.com/news/cybersecurity-incidents-expose-college-board-turnitin-user-data/875934/",
+      "date": "2026-12-02",
+      "summary": "The governance body’s resolutions say closing the Commonwealth University of Pennsylvania campus would hamper regional relationships and public trust.",
+      "observation": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "why_it_matters": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "url": "https://www.highereddive.com/news/mansfield-closure-opposed-by-employee-and-student-assembly/876222/",
       "labels": [
         "NEW",
-        "AFFORDABILITY"
+        "GOVERNANCE"
       ],
-      "score": 18,
+      "score": 27,
       "evidence": {
         "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    },
+    {
+      "id": "d99220e9254a1aaf",
+      "headline": "LSU president threatens legal action if SEC expels the university",
+      "source": "Higher Ed Dive",
+      "date": "2026-12-01",
+      "summary": "The athletic conference plans to vote on whether to kick out Louisiana State University after it played a former basketball pro.",
+      "observation": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "why_it_matters": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "url": "https://www.highereddive.com/news/lsu-president-threatens-legal-action-if-sec-expels-the-university/876082/",
+      "labels": [
+        "NEW",
+        "GOVERNANCE",
+        "LEADERSHIP"
+      ],
+      "score": 26,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    },
+    {
+      "id": "0b7b102863788364",
+      "headline": "Unmanageable Workloads Push Faculty Toward AI Use, Report Finds",
+      "source": "Inside Higher Ed",
+      "date": "2026-12-03",
+      "summary": "Unmanageable Workloads Push Faculty Toward AI Use, Report Finds Emma Whitford Thu, 12/03/2026 - 03:00 AM A new report from the American Association of University Professors highlights the ways faculty members use artificial intelligence, and the many reasons they don’t. Byline(s) Emma Whitford Unmanageable Workloads Push Faculty Toward AI Use, Report Finds Emma Whitford Thu, 12/03/2026 - 03:00 AM A new report from...",
+      "observation": "The AI conversation is starting to move from novelty toward implementation: governance, training, workload, equity, and the points where human judgment still matters.",
+      "why_it_matters": "The AI conversation is starting to move from novelty toward implementation: governance, training, workload, equity, and the points where human judgment still matters.",
+      "url": "https://www.insidehighered.com/news/faculty/teaching/2026/12/03/unmanageable-workloads-push-faculty-toward-ai-use",
+      "labels": [
+        "NEW",
+        "AI"
+      ],
+      "score": 22,
+      "evidence": {
+        "findings": [
+          "Unmanageable Workloads Push Faculty Toward AI Use, Report Finds Emma Whitford Thu, 12/03/2026 - 03:00 AM A new report from the American Association of University Professors highlights the ways faculty members use artificial intelligence, and the many reasons they don’t.",
+          "Byline(s) Emma Whitford Unmanageable Workloads Push Faculty Toward AI Use, Report Finds Emma Whitford Thu, 12/03/2026 - 03:00 AM A new report from..."
+        ],
         "methods": [],
         "limitations": []
       },
@@ -122,60 +154,63 @@
     "ADVISING": 0,
     "EARLY COLLEGE": 0
   },
-  "pattern_this_cycle": "The useful signal this cycle is not a single dramatic announcement, but the accumulation of pressure on colleges to adapt without much spare capacity.",
-  "why_this_matters_now": "The useful signal this cycle is not a single dramatic announcement, but the accumulation of pressure on colleges to adapt without much spare capacity.",
+  "pattern_this_cycle": "The most interesting thread this cycle is governance: how decisions get made, who gets heard, and how institutional authority is being tested.",
+  "why_this_matters_now": "The most interesting thread this cycle is governance: how decisions get made, who gets heard, and how institutional authority is being tested.",
   "linkedin_angles": [
     {
-      "hook": "If the bachelor’s degree is 90 credits, what happens to 2+2?",
+      "hook": "Community college AI strategy needs owners, not just champions",
       "angle": "Best post opportunity this cycle",
-      "draft": "If the bachelor’s degree is 90 credits, what happens to 2+2?\n\nFor decades, community colleges have made students a simple promise. Two years here, two years at a university, and you have a bachelor’s degree. That “2+2” promise is being rewritten. In a growing number of...\n\nThis seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.\n\nFor community colleges, the question is whether the implementation capacity matches the ambition.\n\nSource: https://www.ccdaily.com/2026/11/if-the-bachelors-degree-is-90-credits-what-happens-to-22/?utm_source=rss&utm_medium=rss&utm_campaign=if-the-bachelors-degree-is-90-credits-what-happens-to-22"
+      "draft": "Community college AI strategy needs owners, not just champions\n\nA few months ago, a president shared a story with us that is becoming increasingly common in our work with community colleges: a vendor demoed new financial aid automations to a room full of financial...\n\nThe larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.\n\nFor community colleges, the question is whether the implementation capacity matches the ambition.\n\nSource: https://www.ccdaily.com/2026/12/community-college-ai-strategy-needs-owners-not-just-champions/?utm_source=rss&utm_medium=rss&utm_campaign=community-college-ai-strategy-needs-owners-not-just-champions"
     }
   ],
   "watch_list": [
     {
-      "id": "10777054b7954f31",
-      "headline": "Making college possible before high school",
+      "id": "503fa105cdb031c8",
+      "headline": "Snapshots",
       "source": "Community College Daily",
-      "date": "2026-11-29",
-      "url": "https://www.ccdaily.com/2026/11/making-college-possible-before-high-school/?utm_source=rss&utm_medium=rss&utm_campaign=making-college-possible-before-high-school",
+      "date": "2026-12-02",
+      "url": "https://www.ccdaily.com/2026/12/snapshots-109/?utm_source=rss&utm_medium=rss&utm_campaign=snapshots-109",
       "labels": [
         "COMMUNITY COLLEGE",
-        "AFFORDABILITY"
+        "WORKFORCE"
       ],
-      "score": 23
+      "score": 33
     },
     {
-      "id": "f0e82b28f9898e40",
-      "headline": "Promise programs broaden focus to student success",
-      "source": "Community College Daily",
-      "date": "2026-11-29",
-      "url": "https://www.ccdaily.com/2026/11/promise-programs-broaden-focus-to-student-success-workforce-outcomes/?utm_source=rss&utm_medium=rss&utm_campaign=promise-programs-broaden-focus-to-student-success-workforce-outcomes",
+      "id": "6fb653e7fe553294",
+      "headline": "S&P keeps negative outlook for nonprofit colleges in 2027",
+      "source": "Higher Ed Dive",
+      "date": "2026-12-02",
+      "url": "https://www.highereddive.com/news/sp-keeps-negative-outlook-for-nonprofit-colleges-in-2027/876219/",
       "labels": [
-        "AFFORDABILITY",
-        "STUDENT SUCCESS"
+        "POLICY"
       ],
-      "score": 16
+      "score": 18
     },
     {
-      "id": "0c8985f9703fe533",
-      "headline": "College Board Investigates AI Hack",
+      "id": "27c30d4c5a283702",
+      "headline": "The State of the College Student Experience",
       "source": "Inside Higher Ed",
-      "date": "2026-11-30",
-      "url": "https://www.insidehighered.com/news/quick-takes/2026/11/30/college-board-investigates-ai-hack",
+      "date": "2026-12-03",
+      "url": "https://www.insidehighered.com/news/student-success/academic-life/2026/12/03/state-college-student-experience",
       "labels": [],
       "score": 14
     },
     {
-      "id": "2b0c3353c5de76e7",
-      "headline": "Strike Up the Band",
+      "id": "d2eb3b31ca4c3f60",
+      "headline": "What Next for a Shrinking Sector?",
       "source": "Inside Higher Ed",
-      "date": "2026-11-30",
-      "url": "https://www.insidehighered.com/news/students/academics/2026/11/30/suny-old-westbury-and-other-schools-build-performing-arts",
+      "date": "2026-12-03",
+      "url": "https://www.insidehighered.com/opinion/columns/editors-note/2026/12/03/what-next-shrinking-sector",
       "labels": [],
       "score": 14
     }
   ],
   "archive": [
+    {
+      "label": "Cycle 2026-12-03",
+      "url": "data/archive/2026-12-03.json"
+    },
     {
       "label": "Cycle 2026-12-01",
       "url": "data/archive/2026-12-01.json"
@@ -255,15 +290,10 @@
     {
       "label": "Cycle 2026-10-16",
       "url": "data/archive/2026-10-16.json"
-    },
-    {
-      "label": "Cycle 2026-10-14",
-      "url": "data/archive/2026-10-14.json"
     }
   ],
-  "items_considered": 16,
+  "items_considered": 17,
   "feed_errors": [
-    "Inside Higher Ed: <unknown>:101:73: undefined entity",
     "EDUCAUSE Student Success: <unknown>:2:1326: not well-formed (invalid token)",
     "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Applying-Career-and-Identity-Development-Theories-in-Advising",
     "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Connectivism-A-Learning-Theory-for-Todays-Academic-Advising",
