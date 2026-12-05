@@ -1,0 +1,287 @@
+{
+  "schema_version": "6.2",
+  "product": "Higher-Ed Intelligence Brief",
+  "focus": [
+    "Massachusetts higher education",
+    "Community colleges",
+    "Academic Advising research and practice",
+    "Early College and dual enrollment",
+    "Transfer",
+    "Student success",
+    "Affordability",
+    "Workforce policy",
+    "Governance and leadership",
+    "Practical AI in teaching/advising"
+  ],
+  "cadence": "Monday / Wednesday / Friday",
+  "generated_at": "2026-12-04 20:22 ET",
+  "cycle_date": "2026-12-04",
+  "week_of": "2026-11-30",
+  "freshness": {
+    "cycle_date": "2026-12-04",
+    "days_lookback": 5,
+    "cutoff": "2026-11-29 20:22 ET",
+    "new_count": 4,
+    "updated_count": 0
+  },
+  "sections": [
+    "developments_worth_watching",
+    "pattern_im_seeing",
+    "draft_linkedin_briefs_for_editing",
+    "watch_list",
+    "archive"
+  ],
+  "top_signals": [
+    {
+      "id": "cf43658d0547c79d",
+      "headline": "Pitching Congress on workforce, student success investments",
+      "source": "Community College Daily",
+      "date": "2026-12-03",
+      "summary": "As policymakers debate how to strengthen the nation’s workforce pipeline, community college leaders took a simple message to Capitol Hill on Thursday: The solutions Congress is seeking are already operating in communities across the country....",
+      "observation": "This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.",
+      "why_it_matters": "This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.",
+      "url": "https://www.ccdaily.com/2026/12/pitching-congress-on-workforce-student-success-investments/?utm_source=rss&utm_medium=rss&utm_campaign=pitching-congress-on-workforce-student-success-investments",
+      "labels": [
+        "NEW",
+        "COMMUNITY COLLEGE",
+        "WORKFORCE",
+        "STUDENT SUCCESS"
+      ],
+      "score": 39,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    },
+    {
+      "id": "4c11dd56f00cc6df",
+      "headline": "Poised to drive next phase of apprenticeship expansion",
+      "source": "Community College Daily",
+      "date": "2026-12-03",
+      "summary": "Community colleges already provide much of the infrastructure behind the nation’s registered apprenticeship system, and federal officials are counting on them to play an even larger role as the U.S. seeks to surpass 1 million...",
+      "observation": "This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.",
+      "why_it_matters": "This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.",
+      "url": "https://www.ccdaily.com/2026/12/poised-to-drive-next-phase-of-apprenticeship-expansion/?utm_source=rss&utm_medium=rss&utm_campaign=poised-to-drive-next-phase-of-apprenticeship-expansion",
+      "labels": [
+        "NEW",
+        "COMMUNITY COLLEGE",
+        "WORKFORCE",
+        "POLICY"
+      ],
+      "score": 31,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    },
+    {
+      "id": "7952566d8d2552cd",
+      "headline": "How States Can Advance College Student Success",
+      "source": "Inside Higher Ed",
+      "date": "2026-12-04",
+      "summary": "How States Can Advance College Student Success Joshua.Bay Fri, 12/04/2026 - 03:00 AM At ExcelinEd’s National Summit on Education, speakers explored how state policy can strengthen postsecondary outcomes and promote economic mobility. Byline(s) Joshua Bay How States Can Advance College Student Success Joshua.Bay Fri, 12/04/2026 - 03:00 AM At ExcelinEd’s National Summit on Education, speakers explored how state policy...",
+      "observation": "The part that caught my attention is the operational burden. Student success work does not scale by aspiration alone.",
+      "why_it_matters": "The part that caught my attention is the operational burden. Student success work does not scale by aspiration alone.",
+      "url": "https://www.insidehighered.com/news/student-success/life-after-college/2026/12/04/how-states-can-advance-college-student-success",
+      "labels": [
+        "NEW",
+        "STUDENT SUCCESS",
+        "POLICY"
+      ],
+      "score": 24,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    },
+    {
+      "id": "98e97cc57f051780",
+      "headline": "University of Arkansas System board green-lights merger plans with National Park College",
+      "source": "Higher Ed Dive",
+      "date": "2026-12-03",
+      "summary": "NPC would become the system’s 10th two-year college as it expands its higher ed reach across the state through mergers and acquisitions.",
+      "observation": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
+      "why_it_matters": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
+      "url": "https://www.highereddive.com/news/university-of-arkansas-system-board-green-lights-merger-plans-with-national/876351/",
+      "labels": [
+        "NEW",
+        "COMMUNITY COLLEGE"
+      ],
+      "score": 19,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    }
+  ],
+  "research_context": [],
+  "priority_coverage": {
+    "ADVISING": 0,
+    "EARLY COLLEGE": 0
+  },
+  "pattern_this_cycle": "Workforce alignment keeps showing up as a policy ambition. The harder question is whether colleges are being funded for the complexity of delivering it.",
+  "why_this_matters_now": "Workforce alignment keeps showing up as a policy ambition. The harder question is whether colleges are being funded for the complexity of delivering it.",
+  "linkedin_angles": [
+    {
+      "hook": "Pitching Congress on workforce, student success investments",
+      "angle": "Best post opportunity this cycle",
+      "draft": "Pitching Congress on workforce, student success investments\n\nAs policymakers debate how to strengthen the nation’s workforce pipeline, community college leaders took a simple message to Capitol Hill on Thursday: The solutions Congress is seeking are already operating in communities across the country....\n\nThis connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.\n\nThe practical test is whether students experience a clearer path and timely human help—not merely another initiative or platform.\n\nSource: https://www.ccdaily.com/2026/12/pitching-congress-on-workforce-student-success-investments/?utm_source=rss&utm_medium=rss&utm_campaign=pitching-congress-on-workforce-student-success-investments"
+    }
+  ],
+  "watch_list": [
+    {
+      "id": "677862c560d38c0b",
+      "headline": "A new model for apprenticeships",
+      "source": "Community College Daily",
+      "date": "2026-12-03",
+      "url": "https://www.ccdaily.com/2026/12/a-new-model-for-apprenticeships/?utm_source=rss&utm_medium=rss&utm_campaign=a-new-model-for-apprenticeships",
+      "labels": [
+        "COMMUNITY COLLEGE"
+      ],
+      "score": 27
+    },
+    {
+      "id": "e8e7381fabb1ef07",
+      "headline": "Black Student Priority Removed From Breonna Taylor Scholarships",
+      "source": "Inside Higher Ed",
+      "date": "2026-12-04",
+      "url": "https://www.insidehighered.com/news/diversity/race-ethnicity/2026/12/04/black-student-priority-removed-taylor-scholarships",
+      "labels": [],
+      "score": 14
+    },
+    {
+      "id": "884fa153d6f988aa",
+      "headline": "HUD Probes 28 Colleges for Alleged Racial Housing Discrimination",
+      "source": "Inside Higher Ed",
+      "date": "2026-12-04",
+      "url": "https://www.insidehighered.com/news/quick-takes/2026/12/04/hud-probes-28-colleges-racial-housing-discrimination",
+      "labels": [],
+      "score": 14
+    },
+    {
+      "id": "2e1dfe479d4d9450",
+      "headline": "Austin Peay State University Apologizes for ‘Insensitive’ Response to Noose",
+      "source": "Inside Higher Ed",
+      "date": "2026-12-04",
+      "url": "https://www.insidehighered.com/news/diversity/race-ethnicity/2026/12/04/austin-peay-state-apologizes-response-noose",
+      "labels": [],
+      "score": 14
+    }
+  ],
+  "archive": [
+    {
+      "label": "Cycle 2026-12-04",
+      "url": "data/archive/2026-12-04.json"
+    },
+    {
+      "label": "Cycle 2026-12-03",
+      "url": "data/archive/2026-12-03.json"
+    },
+    {
+      "label": "Cycle 2026-12-01",
+      "url": "data/archive/2026-12-01.json"
+    },
+    {
+      "label": "Cycle 2026-11-27",
+      "url": "data/archive/2026-11-27.json"
+    },
+    {
+      "label": "Cycle 2026-11-25",
+      "url": "data/archive/2026-11-25.json"
+    },
+    {
+      "label": "Cycle 2026-11-23",
+      "url": "data/archive/2026-11-23.json"
+    },
+    {
+      "label": "Cycle 2026-11-20",
+      "url": "data/archive/2026-11-20.json"
+    },
+    {
+      "label": "Cycle 2026-11-18",
+      "url": "data/archive/2026-11-18.json"
+    },
+    {
+      "label": "Cycle 2026-11-16",
+      "url": "data/archive/2026-11-16.json"
+    },
+    {
+      "label": "Cycle 2026-11-13",
+      "url": "data/archive/2026-11-13.json"
+    },
+    {
+      "label": "Cycle 2026-11-11",
+      "url": "data/archive/2026-11-11.json"
+    },
+    {
+      "label": "Cycle 2026-11-09",
+      "url": "data/archive/2026-11-09.json"
+    },
+    {
+      "label": "Cycle 2026-11-06",
+      "url": "data/archive/2026-11-06.json"
+    },
+    {
+      "label": "Cycle 2026-11-04",
+      "url": "data/archive/2026-11-04.json"
+    },
+    {
+      "label": "Cycle 2026-11-02",
+      "url": "data/archive/2026-11-02.json"
+    },
+    {
+      "label": "Cycle 2026-10-30",
+      "url": "data/archive/2026-10-30.json"
+    },
+    {
+      "label": "Cycle 2026-10-28",
+      "url": "data/archive/2026-10-28.json"
+    },
+    {
+      "label": "Cycle 2026-10-26",
+      "url": "data/archive/2026-10-26.json"
+    },
+    {
+      "label": "Cycle 2026-10-23",
+      "url": "data/archive/2026-10-23.json"
+    },
+    {
+      "label": "Cycle 2026-10-21",
+      "url": "data/archive/2026-10-21.json"
+    },
+    {
+      "label": "Cycle 2026-10-19",
+      "url": "data/archive/2026-10-19.json"
+    }
+  ],
+  "items_considered": 11,
+  "feed_errors": [
+    "EDUCAUSE Student Success: <unknown>:2:1326: not well-formed (invalid token)",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Applying-Career-and-Identity-Development-Theories-in-Advising",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Connectivism-A-Learning-Theory-for-Todays-Academic-Advising",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Intrusive-Advising-101-How-to-be-Intrusive-Without-Intruding",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Intrusive-Advising",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Key-Theories-of-Lev-Vygotsky-and-John-Dewey-Implications-for-Academic-Advising-Theory",
+    "CCRC Advising and Student Supports: no exact publication date: https://ccrc.tc.columbia.edu/publications/advising-student-supports-community-colleges.html",
+    "Massachusetts DESE Announcements: https://www.mass.gov/news/governor-healey-awards-nearly-1-million-to-expand-dual-enrollment-opportunities-for-massachusetts-high-school-students: robots.txt unavailable; monitoring skipped",
+    "Massachusetts DESE Announcements: https://www.mass.gov/news/healey-driscoll-administration-announces-historic-early-college-expansion-creating-nearly-1700-additional-seats-for-high-school-students: robots.txt disallows this resource",
+    "Massachusetts DESE Announcements: https://www.mass.gov/news/healey-driscoll-administration-awards-82-million-to-expand-early-college-programs-across-massachusetts: robots.txt disallows this resource",
+    "Massachusetts DESE Announcements: https://www.mass.gov/news/governor-healey-sets-goal-of-enrolling-100000-early-college-students-by-2036: robots.txt disallows this resource",
+    "Massachusetts DESE Early College: no matching publication links in accessible HTML",
+    "Massachusetts DHE News Releases: no matching publication links in accessible HTML",
+    "Massachusetts DHE Early College: no matching publication links in accessible HTML",
+    "MassINC Early College Research and Policy: no matching publication links in accessible HTML"
+  ],
+  "site": {
+    "public_base_url": "https://merder.org/higher-ed-intel/",
+    "title": "Massachusetts Higher-Ed Intelligence Brief"
+  }
+}

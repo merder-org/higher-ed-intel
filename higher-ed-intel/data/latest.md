@@ -1,66 +1,59 @@
-# Higher-Ed Intelligence Brief — 2026-12-03
+# Higher-Ed Intelligence Brief — 2026-12-04
 
-_Generated: 2026-12-03 14:58 ET_
+_Generated: 2026-12-04 20:22 ET_
 
 ## Developments Worth Watching
 
-### Community college AI strategy needs owners, not just champions
-- Source: Community College Daily (2026-12-02)
-- Labels: NEW, COMMUNITY COLLEGE, AFFORDABILITY, GOVERNANCE, LEADERSHIP
-- Summary: A few months ago, a president shared a story with us that is becoming increasingly common in our work with community colleges: a vendor demoed new financial aid automations to a room full of financial...
-- What caught my attention: The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.
-- Link: https://www.ccdaily.com/2026/12/community-college-ai-strategy-needs-owners-not-just-champions/?utm_source=rss&utm_medium=rss&utm_campaign=community-college-ai-strategy-needs-owners-not-just-champions
+### Pitching Congress on workforce, student success investments
+- Source: Community College Daily (2026-12-03)
+- Labels: NEW, COMMUNITY COLLEGE, WORKFORCE, STUDENT SUCCESS
+- Summary: As policymakers debate how to strengthen the nation’s workforce pipeline, community college leaders took a simple message to Capitol Hill on Thursday: The solutions Congress is seeking are already operating in communities across the country....
+- What caught my attention: This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.
+- Link: https://www.ccdaily.com/2026/12/pitching-congress-on-workforce-student-success-investments/?utm_source=rss&utm_medium=rss&utm_campaign=pitching-congress-on-workforce-student-success-investments
 
-### Pollard: Community colleges must drive civic vitality
-- Source: Community College Daily (2026-12-02)
-- Labels: NEW, COMMUNITY COLLEGE, WORKFORCE, AFFORDABILITY, GOVERNANCE, LEADERSHIP
-- Summary: Community colleges have long emphasized access, affordability and workforce preparation. But according to DeRionne Pollard, president and CEO of the American Association of Community Colleges (AACC), those strengths alone no longer capture their full role...
-- What caught my attention: The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.
-- Link: https://www.ccdaily.com/2026/12/pollard-community-colleges-must-drive-civic-vitality/?utm_source=rss&utm_medium=rss&utm_campaign=pollard-community-colleges-must-drive-civic-vitality
+### Poised to drive next phase of apprenticeship expansion
+- Source: Community College Daily (2026-12-03)
+- Labels: NEW, COMMUNITY COLLEGE, WORKFORCE, POLICY
+- Summary: Community colleges already provide much of the infrastructure behind the nation’s registered apprenticeship system, and federal officials are counting on them to play an even larger role as the U.S. seeks to surpass 1 million...
+- What caught my attention: This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.
+- Link: https://www.ccdaily.com/2026/12/poised-to-drive-next-phase-of-apprenticeship-expansion/?utm_source=rss&utm_medium=rss&utm_campaign=poised-to-drive-next-phase-of-apprenticeship-expansion
 
-### Mansfield closure opposed by employee and student assembly
-- Source: Higher Ed Dive (2026-12-02)
-- Labels: NEW, GOVERNANCE
-- Summary: The governance body’s resolutions say closing the Commonwealth University of Pennsylvania campus would hamper regional relationships and public trust.
-- What caught my attention: The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.
-- Link: https://www.highereddive.com/news/mansfield-closure-opposed-by-employee-and-student-assembly/876222/
+### How States Can Advance College Student Success
+- Source: Inside Higher Ed (2026-12-04)
+- Labels: NEW, STUDENT SUCCESS, POLICY
+- Summary: How States Can Advance College Student Success Joshua.Bay Fri, 12/04/2026 - 03:00 AM At ExcelinEd’s National Summit on Education, speakers explored how state policy can strengthen postsecondary outcomes and promote economic mobility. Byline(s) Joshua Bay How States Can Advance College Student Success Joshua.Bay Fri, 12/04/2026 - 03:00 AM At ExcelinEd’s National Summit on Education, speakers explored how state policy...
+- What caught my attention: The part that caught my attention is the operational burden. Student success work does not scale by aspiration alone.
+- Link: https://www.insidehighered.com/news/student-success/life-after-college/2026/12/04/how-states-can-advance-college-student-success
 
-### LSU president threatens legal action if SEC expels the university
-- Source: Higher Ed Dive (2026-12-01)
-- Labels: NEW, GOVERNANCE, LEADERSHIP
-- Summary: The athletic conference plans to vote on whether to kick out Louisiana State University after it played a former basketball pro.
-- What caught my attention: The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.
-- Link: https://www.highereddive.com/news/lsu-president-threatens-legal-action-if-sec-expels-the-university/876082/
-
-### Unmanageable Workloads Push Faculty Toward AI Use, Report Finds
-- Source: Inside Higher Ed (2026-12-03)
-- Labels: NEW, AI
-- Summary: Unmanageable Workloads Push Faculty Toward AI Use, Report Finds Emma Whitford Thu, 12/03/2026 - 03:00 AM A new report from the American Association of University Professors highlights the ways faculty members use artificial intelligence, and the many reasons they don’t. Byline(s) Emma Whitford Unmanageable Workloads Push Faculty Toward AI Use, Report Finds Emma Whitford Thu, 12/03/2026 - 03:00 AM A new report from...
-- What caught my attention: The AI conversation is starting to move from novelty toward implementation: governance, training, workload, equity, and the points where human judgment still matters.
-- Link: https://www.insidehighered.com/news/faculty/teaching/2026/12/03/unmanageable-workloads-push-faculty-toward-ai-use
+### University of Arkansas System board green-lights merger plans with National Park College
+- Source: Higher Ed Dive (2026-12-03)
+- Labels: NEW, COMMUNITY COLLEGE
+- Summary: NPC would become the system’s 10th two-year college as it expands its higher ed reach across the state through mergers and acquisitions.
+- What caught my attention: This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.
+- Link: https://www.highereddive.com/news/university-of-arkansas-system-board-green-lights-merger-plans-with-national/876351/
 
 ## Pattern I’m Seeing
 
-The most interesting thread this cycle is governance: how decisions get made, who gets heard, and how institutional authority is being tested.
+Workforce alignment keeps showing up as a policy ambition. The harder question is whether colleges are being funded for the complexity of delivering it.
 
 ## Draft LinkedIn Briefs for Editing
 
-### Community college AI strategy needs owners, not just champions
+### Pitching Congress on workforce, student success investments
 - Angle: Best post opportunity this cycle
 
-Community college AI strategy needs owners, not just champions
+Pitching Congress on workforce, student success investments
 
-A few months ago, a president shared a story with us that is becoming increasingly common in our work with community colleges: a vendor demoed new financial aid automations to a room full of financial...
+As policymakers debate how to strengthen the nation’s workforce pipeline, community college leaders took a simple message to Capitol Hill on Thursday: The solutions Congress is seeking are already operating in communities across the country....
 
-The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.
+This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.
 
-For community colleges, the question is whether the implementation capacity matches the ambition.
+The practical test is whether students experience a clearer path and timely human help—not merely another initiative or platform.
 
-Source: https://www.ccdaily.com/2026/12/community-college-ai-strategy-needs-owners-not-just-champions/?utm_source=rss&utm_medium=rss&utm_campaign=community-college-ai-strategy-needs-owners-not-just-champions
+Source: https://www.ccdaily.com/2026/12/pitching-congress-on-workforce-student-success-investments/?utm_source=rss&utm_medium=rss&utm_campaign=pitching-congress-on-workforce-student-success-investments
 
 ## Watch List
 
-- Snapshots (Community College Daily, 2026-12-02)
-- S&P keeps negative outlook for nonprofit colleges in 2027 (Higher Ed Dive, 2026-12-02)
-- The State of the College Student Experience (Inside Higher Ed, 2026-12-03)
-- What Next for a Shrinking Sector? (Inside Higher Ed, 2026-12-03)
+- A new model for apprenticeships (Community College Daily, 2026-12-03)
+- Black Student Priority Removed From Breonna Taylor Scholarships (Inside Higher Ed, 2026-12-04)
+- HUD Probes 28 Colleges for Alleged Racial Housing Discrimination (Inside Higher Ed, 2026-12-04)
+- Austin Peay State University Apologizes for ‘Insensitive’ Response to Noose (Inside Higher Ed, 2026-12-04)
