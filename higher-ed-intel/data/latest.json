@@ -14,14 +14,14 @@
     "Practical AI in teaching/advising"
   ],
   "cadence": "Monday / Wednesday / Friday",
-  "generated_at": "2026-12-04 20:22 ET",
-  "cycle_date": "2026-12-04",
-  "week_of": "2026-11-30",
+  "generated_at": "2026-12-08 01:15 ET",
+  "cycle_date": "2026-12-08",
+  "week_of": "2026-12-07",
   "freshness": {
-    "cycle_date": "2026-12-04",
+    "cycle_date": "2026-12-08",
     "days_lookback": 5,
-    "cutoff": "2026-11-29 20:22 ET",
-    "new_count": 4,
+    "cutoff": "2026-12-03 01:15 ET",
+    "new_count": 5,
     "updated_count": 0
   },
   "sections": [
@@ -33,41 +33,17 @@
   ],
   "top_signals": [
     {
-      "id": "cf43658d0547c79d",
-      "headline": "Pitching Congress on workforce, student success investments",
-      "source": "Community College Daily",
-      "date": "2026-12-03",
-      "summary": "As policymakers debate how to strengthen the nation’s workforce pipeline, community college leaders took a simple message to Capitol Hill on Thursday: The solutions Congress is seeking are already operating in communities across the country....",
-      "observation": "This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.",
-      "why_it_matters": "This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.",
-      "url": "https://www.ccdaily.com/2026/12/pitching-congress-on-workforce-student-success-investments/?utm_source=rss&utm_medium=rss&utm_campaign=pitching-congress-on-workforce-student-success-investments",
+      "id": "15840300eb987f4a",
+      "headline": "Gov. Beshear slams University of Kentucky tech policy draft to ban political activity",
+      "source": "Higher Ed Dive",
+      "date": "2026-12-07",
+      "summary": "The draft policy would ban “political activity of any types” on university Wi-Fi and technology, drawing free speech and academic freedom concerns.",
+      "observation": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "why_it_matters": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "url": "https://www.highereddive.com/news/gov-beshear-slams-university-of-kentucky-tech-policy-draft-to-ban-politica/876618/",
       "labels": [
         "NEW",
-        "COMMUNITY COLLEGE",
-        "WORKFORCE",
-        "STUDENT SUCCESS"
-      ],
-      "score": 39,
-      "evidence": {
-        "findings": [],
-        "methods": [],
-        "limitations": []
-      },
-      "retrieval_method": "rss"
-    },
-    {
-      "id": "4c11dd56f00cc6df",
-      "headline": "Poised to drive next phase of apprenticeship expansion",
-      "source": "Community College Daily",
-      "date": "2026-12-03",
-      "summary": "Community colleges already provide much of the infrastructure behind the nation’s registered apprenticeship system, and federal officials are counting on them to play an even larger role as the U.S. seeks to surpass 1 million...",
-      "observation": "This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.",
-      "why_it_matters": "This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.",
-      "url": "https://www.ccdaily.com/2026/12/poised-to-drive-next-phase-of-apprenticeship-expansion/?utm_source=rss&utm_medium=rss&utm_campaign=poised-to-drive-next-phase-of-apprenticeship-expansion",
-      "labels": [
-        "NEW",
-        "COMMUNITY COLLEGE",
-        "WORKFORCE",
+        "GOVERNANCE",
         "POLICY"
       ],
       "score": 31,
@@ -79,17 +55,60 @@
       "retrieval_method": "rss"
     },
     {
-      "id": "7952566d8d2552cd",
-      "headline": "How States Can Advance College Student Success",
-      "source": "Inside Higher Ed",
-      "date": "2026-12-04",
-      "summary": "How States Can Advance College Student Success Joshua.Bay Fri, 12/04/2026 - 03:00 AM At ExcelinEd’s National Summit on Education, speakers explored how state policy can strengthen postsecondary outcomes and promote economic mobility. Byline(s) Joshua Bay How States Can Advance College Student Success Joshua.Bay Fri, 12/04/2026 - 03:00 AM At ExcelinEd’s National Summit on Education, speakers explored how state policy...",
-      "observation": "The part that caught my attention is the operational burden. Student success work does not scale by aspiration alone.",
-      "why_it_matters": "The part that caught my attention is the operational burden. Student success work does not scale by aspiration alone.",
-      "url": "https://www.insidehighered.com/news/student-success/life-after-college/2026/12/04/how-states-can-advance-college-student-success",
+      "id": "681e67d9bf83d9fe",
+      "headline": "Applying futurism to higher ed",
+      "source": "Community College Daily",
+      "date": "2026-12-06",
+      "summary": "Community colleges have long helped students prepare for what comes next. But in an era of rapid technological change, workforce disruption and economic uncertainty, some leaders say institutions also need to become better at anticipating...",
+      "observation": "This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.",
+      "why_it_matters": "This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.",
+      "url": "https://www.ccdaily.com/2026/12/applying-futurism-to-higher-ed/?utm_source=rss&utm_medium=rss&utm_campaign=applying-futurism-to-higher-ed",
       "labels": [
         "NEW",
-        "STUDENT SUCCESS",
+        "COMMUNITY COLLEGE",
+        "WORKFORCE"
+      ],
+      "score": 29,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    },
+    {
+      "id": "cd613a14cf2d434e",
+      "headline": "Six tries, one breakthrough",
+      "source": "Community College Daily",
+      "date": "2026-12-07",
+      "summary": "For nearly 50 years, Mt. Hood Community College (MHCC) had the same problem: aging facilities and no major local investment to address them. It also had the same result. Six times, voters rejected bond measures...",
+      "observation": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
+      "why_it_matters": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
+      "url": "https://www.ccdaily.com/2026/12/six-tries-one-breakthrough/?utm_source=rss&utm_medium=rss&utm_campaign=six-tries-one-breakthrough",
+      "labels": [
+        "NEW",
+        "COMMUNITY COLLEGE"
+      ],
+      "score": 27,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    },
+    {
+      "id": "8879af7268538bdc",
+      "headline": "Faculty Push Back Against Wisconsin Transfer Policy",
+      "source": "Inside Higher Ed",
+      "date": "2026-12-07",
+      "summary": "Faculty Push Back Against Wisconsin Transfer Policy Olivia.sanchez Mon, 12/07/2026 - 03:00 AM Universities of Wisconsin professors continue to worry that new standardized general education requirements are overly broad and may create unintended challenges for students. Byline(s) Olivia Sanchez",
+      "observation": "This is worth watching because transfer reform only becomes real when credits move cleanly, requirements are legible, and advisors have pathways they can actually trust.",
+      "why_it_matters": "This is worth watching because transfer reform only becomes real when credits move cleanly, requirements are legible, and advisors have pathways they can actually trust.",
+      "url": "https://www.insidehighered.com/news/faculty/curriculum/2026/12/07/faculty-push-back-against-wisconsin-transfer-policy",
+      "labels": [
+        "NEW",
+        "TRANSFER",
         "POLICY"
       ],
       "score": 24,
@@ -101,19 +120,19 @@
       "retrieval_method": "rss"
     },
     {
-      "id": "98e97cc57f051780",
-      "headline": "University of Arkansas System board green-lights merger plans with National Park College",
-      "source": "Higher Ed Dive",
-      "date": "2026-12-03",
-      "summary": "NPC would become the system’s 10th two-year college as it expands its higher ed reach across the state through mergers and acquisitions.",
-      "observation": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
-      "why_it_matters": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
-      "url": "https://www.highereddive.com/news/university-of-arkansas-system-board-green-lights-merger-plans-with-national/876351/",
+      "id": "d806044dbdad0611",
+      "headline": "Preparing Students for Life in the Age of AI",
+      "source": "Inside Higher Ed",
+      "date": "2026-12-07",
+      "summary": "Preparing Students for Life in the Age of AI Joshua.Bay Mon, 12/07/2026 - 03:00 AM At ExcelinEd’s National Summit on Education, speakers examined the implications of artificial intelligence for students’ social development and career readiness. Byline(s) Joshua Bay",
+      "observation": "The AI conversation is starting to move from novelty toward implementation: governance, training, workload, equity, and the points where human judgment still matters.",
+      "why_it_matters": "The AI conversation is starting to move from novelty toward implementation: governance, training, workload, equity, and the points where human judgment still matters.",
+      "url": "https://www.insidehighered.com/news/student-success/health-wellness/2026/12/07/preparing-students-life-age-ai",
       "labels": [
         "NEW",
-        "COMMUNITY COLLEGE"
+        "AI"
       ],
-      "score": 19,
+      "score": 18,
       "evidence": {
         "findings": [],
         "methods": [],
@@ -127,56 +146,58 @@
     "ADVISING": 0,
     "EARLY COLLEGE": 0
   },
-  "pattern_this_cycle": "Workforce alignment keeps showing up as a policy ambition. The harder question is whether colleges are being funded for the complexity of delivering it.",
-  "why_this_matters_now": "Workforce alignment keeps showing up as a policy ambition. The harder question is whether colleges are being funded for the complexity of delivering it.",
+  "pattern_this_cycle": "The most interesting thread this cycle is governance: how decisions get made, who gets heard, and how institutional authority is being tested.",
+  "why_this_matters_now": "The most interesting thread this cycle is governance: how decisions get made, who gets heard, and how institutional authority is being tested.",
   "linkedin_angles": [
     {
-      "hook": "Pitching Congress on workforce, student success investments",
+      "hook": "Gov. Beshear slams University of Kentucky tech policy draft to ban political activity",
       "angle": "Best post opportunity this cycle",
-      "draft": "Pitching Congress on workforce, student success investments\n\nAs policymakers debate how to strengthen the nation’s workforce pipeline, community college leaders took a simple message to Capitol Hill on Thursday: The solutions Congress is seeking are already operating in communities across the country....\n\nThis connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.\n\nThe practical test is whether students experience a clearer path and timely human help—not merely another initiative or platform.\n\nSource: https://www.ccdaily.com/2026/12/pitching-congress-on-workforce-student-success-investments/?utm_source=rss&utm_medium=rss&utm_campaign=pitching-congress-on-workforce-student-success-investments"
+      "draft": "Gov. Beshear slams University of Kentucky tech policy draft to ban political activity\n\nThe draft policy would ban “political activity of any types” on university Wi-Fi and technology, drawing free speech and academic freedom concerns.\n\nThe larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.\n\nThe part worth watching is what changes operationally for students and the people who support them.\n\nSource: https://www.highereddive.com/news/gov-beshear-slams-university-of-kentucky-tech-policy-draft-to-ban-politica/876618/"
     }
   ],
   "watch_list": [
     {
-      "id": "677862c560d38c0b",
-      "headline": "A new model for apprenticeships",
-      "source": "Community College Daily",
-      "date": "2026-12-03",
-      "url": "https://www.ccdaily.com/2026/12/a-new-model-for-apprenticeships/?utm_source=rss&utm_medium=rss&utm_campaign=a-new-model-for-apprenticeships",
-      "labels": [
-        "COMMUNITY COLLEGE"
-      ],
-      "score": 27
+      "id": "bd8d289a87166131",
+      "headline": "Academic integrity in online learning: The advantage is in the data",
+      "source": "Higher Ed Dive",
+      "date": "2026-12-07",
+      "url": "https://www.highereddive.com/spons/academic-integrity-in-online-learning-the-advantage-is-in-the-data/875943/",
+      "labels": [],
+      "score": 18
     },
     {
-      "id": "e8e7381fabb1ef07",
-      "headline": "Black Student Priority Removed From Breonna Taylor Scholarships",
+      "id": "87917afb0a711fa2",
+      "headline": "End of an Era",
       "source": "Inside Higher Ed",
-      "date": "2026-12-04",
-      "url": "https://www.insidehighered.com/news/diversity/race-ethnicity/2026/12/04/black-student-priority-removed-taylor-scholarships",
+      "date": "2026-12-07",
+      "url": "https://www.insidehighered.com/opinion/columns/tough-love/2026/12/07/few-thoughts-sale-chronicle-column",
       "labels": [],
       "score": 14
     },
     {
-      "id": "884fa153d6f988aa",
-      "headline": "HUD Probes 28 Colleges for Alleged Racial Housing Discrimination",
+      "id": "abd7210dae2d225c",
+      "headline": "How ‘Nimble’ SNHU Disrupted Higher Ed",
       "source": "Inside Higher Ed",
-      "date": "2026-12-04",
-      "url": "https://www.insidehighered.com/news/quick-takes/2026/12/04/hud-probes-28-colleges-racial-housing-discrimination",
+      "date": "2026-12-07",
+      "url": "https://www.insidehighered.com/news/tech-innovation/teaching-learning/2026/12/07/how-nimble-snhu-disrupted-higher-ed",
       "labels": [],
       "score": 14
     },
     {
-      "id": "2e1dfe479d4d9450",
-      "headline": "Austin Peay State University Apologizes for ‘Insensitive’ Response to Noose",
+      "id": "094b9eb14a00cb04",
+      "headline": "Auburn Board Lands ‘3 Big Blows’ on Faculty, Professors Say",
       "source": "Inside Higher Ed",
-      "date": "2026-12-04",
-      "url": "https://www.insidehighered.com/news/diversity/race-ethnicity/2026/12/04/austin-peay-state-apologizes-response-noose",
+      "date": "2026-12-07",
+      "url": "https://www.insidehighered.com/news/faculty/tenure/2026/12/07/auburn-lands-3-big-blows-faculty-professors-say",
       "labels": [],
       "score": 14
     }
   ],
   "archive": [
+    {
+      "label": "Cycle 2026-12-08",
+      "url": "data/archive/2026-12-08.json"
+    },
     {
       "label": "Cycle 2026-12-04",
       "url": "data/archive/2026-12-04.json"
@@ -256,14 +277,11 @@
     {
       "label": "Cycle 2026-10-21",
       "url": "data/archive/2026-10-21.json"
-    },
-    {
-      "label": "Cycle 2026-10-19",
-      "url": "data/archive/2026-10-19.json"
     }
   ],
-  "items_considered": 11,
+  "items_considered": 15,
   "feed_errors": [
+    "Inside Higher Ed: <unknown>:231:43: undefined entity",
     "EDUCAUSE Student Success: <unknown>:2:1326: not well-formed (invalid token)",
     "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Applying-Career-and-Identity-Development-Theories-in-Advising",
     "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Connectivism-A-Learning-Theory-for-Todays-Academic-Advising",

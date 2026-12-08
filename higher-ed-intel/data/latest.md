@@ -1,59 +1,66 @@
-# Higher-Ed Intelligence Brief — 2026-12-04
+# Higher-Ed Intelligence Brief — 2026-12-08
 
-_Generated: 2026-12-04 20:22 ET_
+_Generated: 2026-12-08 01:15 ET_
 
 ## Developments Worth Watching
 
-### Pitching Congress on workforce, student success investments
-- Source: Community College Daily (2026-12-03)
-- Labels: NEW, COMMUNITY COLLEGE, WORKFORCE, STUDENT SUCCESS
-- Summary: As policymakers debate how to strengthen the nation’s workforce pipeline, community college leaders took a simple message to Capitol Hill on Thursday: The solutions Congress is seeking are already operating in communities across the country....
+### Gov. Beshear slams University of Kentucky tech policy draft to ban political activity
+- Source: Higher Ed Dive (2026-12-07)
+- Labels: NEW, GOVERNANCE, POLICY
+- Summary: The draft policy would ban “political activity of any types” on university Wi-Fi and technology, drawing free speech and academic freedom concerns.
+- What caught my attention: The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.
+- Link: https://www.highereddive.com/news/gov-beshear-slams-university-of-kentucky-tech-policy-draft-to-ban-politica/876618/
+
+### Applying futurism to higher ed
+- Source: Community College Daily (2026-12-06)
+- Labels: NEW, COMMUNITY COLLEGE, WORKFORCE
+- Summary: Community colleges have long helped students prepare for what comes next. But in an era of rapid technological change, workforce disruption and economic uncertainty, some leaders say institutions also need to become better at anticipating...
 - What caught my attention: This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.
-- Link: https://www.ccdaily.com/2026/12/pitching-congress-on-workforce-student-success-investments/?utm_source=rss&utm_medium=rss&utm_campaign=pitching-congress-on-workforce-student-success-investments
+- Link: https://www.ccdaily.com/2026/12/applying-futurism-to-higher-ed/?utm_source=rss&utm_medium=rss&utm_campaign=applying-futurism-to-higher-ed
 
-### Poised to drive next phase of apprenticeship expansion
-- Source: Community College Daily (2026-12-03)
-- Labels: NEW, COMMUNITY COLLEGE, WORKFORCE, POLICY
-- Summary: Community colleges already provide much of the infrastructure behind the nation’s registered apprenticeship system, and federal officials are counting on them to play an even larger role as the U.S. seeks to surpass 1 million...
-- What caught my attention: This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.
-- Link: https://www.ccdaily.com/2026/12/poised-to-drive-next-phase-of-apprenticeship-expansion/?utm_source=rss&utm_medium=rss&utm_campaign=poised-to-drive-next-phase-of-apprenticeship-expansion
-
-### How States Can Advance College Student Success
-- Source: Inside Higher Ed (2026-12-04)
-- Labels: NEW, STUDENT SUCCESS, POLICY
-- Summary: How States Can Advance College Student Success Joshua.Bay Fri, 12/04/2026 - 03:00 AM At ExcelinEd’s National Summit on Education, speakers explored how state policy can strengthen postsecondary outcomes and promote economic mobility. Byline(s) Joshua Bay How States Can Advance College Student Success Joshua.Bay Fri, 12/04/2026 - 03:00 AM At ExcelinEd’s National Summit on Education, speakers explored how state policy...
-- What caught my attention: The part that caught my attention is the operational burden. Student success work does not scale by aspiration alone.
-- Link: https://www.insidehighered.com/news/student-success/life-after-college/2026/12/04/how-states-can-advance-college-student-success
-
-### University of Arkansas System board green-lights merger plans with National Park College
-- Source: Higher Ed Dive (2026-12-03)
+### Six tries, one breakthrough
+- Source: Community College Daily (2026-12-07)
 - Labels: NEW, COMMUNITY COLLEGE
-- Summary: NPC would become the system’s 10th two-year college as it expands its higher ed reach across the state through mergers and acquisitions.
+- Summary: For nearly 50 years, Mt. Hood Community College (MHCC) had the same problem: aging facilities and no major local investment to address them. It also had the same result. Six times, voters rejected bond measures...
 - What caught my attention: This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.
-- Link: https://www.highereddive.com/news/university-of-arkansas-system-board-green-lights-merger-plans-with-national/876351/
+- Link: https://www.ccdaily.com/2026/12/six-tries-one-breakthrough/?utm_source=rss&utm_medium=rss&utm_campaign=six-tries-one-breakthrough
+
+### Faculty Push Back Against Wisconsin Transfer Policy
+- Source: Inside Higher Ed (2026-12-07)
+- Labels: NEW, TRANSFER, POLICY
+- Summary: Faculty Push Back Against Wisconsin Transfer Policy Olivia.sanchez Mon, 12/07/2026 - 03:00 AM Universities of Wisconsin professors continue to worry that new standardized general education requirements are overly broad and may create unintended challenges for students. Byline(s) Olivia Sanchez
+- What caught my attention: This is worth watching because transfer reform only becomes real when credits move cleanly, requirements are legible, and advisors have pathways they can actually trust.
+- Link: https://www.insidehighered.com/news/faculty/curriculum/2026/12/07/faculty-push-back-against-wisconsin-transfer-policy
+
+### Preparing Students for Life in the Age of AI
+- Source: Inside Higher Ed (2026-12-07)
+- Labels: NEW, AI
+- Summary: Preparing Students for Life in the Age of AI Joshua.Bay Mon, 12/07/2026 - 03:00 AM At ExcelinEd’s National Summit on Education, speakers examined the implications of artificial intelligence for students’ social development and career readiness. Byline(s) Joshua Bay
+- What caught my attention: The AI conversation is starting to move from novelty toward implementation: governance, training, workload, equity, and the points where human judgment still matters.
+- Link: https://www.insidehighered.com/news/student-success/health-wellness/2026/12/07/preparing-students-life-age-ai
 
 ## Pattern I’m Seeing
 
-Workforce alignment keeps showing up as a policy ambition. The harder question is whether colleges are being funded for the complexity of delivering it.
+The most interesting thread this cycle is governance: how decisions get made, who gets heard, and how institutional authority is being tested.
 
 ## Draft LinkedIn Briefs for Editing
 
-### Pitching Congress on workforce, student success investments
+### Gov. Beshear slams University of Kentucky tech policy draft to ban political activity
 - Angle: Best post opportunity this cycle
 
-Pitching Congress on workforce, student success investments
+Gov. Beshear slams University of Kentucky tech policy draft to ban political activity
 
-As policymakers debate how to strengthen the nation’s workforce pipeline, community college leaders took a simple message to Capitol Hill on Thursday: The solutions Congress is seeking are already operating in communities across the country....
+The draft policy would ban “political activity of any types” on university Wi-Fi and technology, drawing free speech and academic freedom concerns.
 
-This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.
+The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.
 
-The practical test is whether students experience a clearer path and timely human help—not merely another initiative or platform.
+The part worth watching is what changes operationally for students and the people who support them.
 
-Source: https://www.ccdaily.com/2026/12/pitching-congress-on-workforce-student-success-investments/?utm_source=rss&utm_medium=rss&utm_campaign=pitching-congress-on-workforce-student-success-investments
+Source: https://www.highereddive.com/news/gov-beshear-slams-university-of-kentucky-tech-policy-draft-to-ban-politica/876618/
 
 ## Watch List
 
-- A new model for apprenticeships (Community College Daily, 2026-12-03)
-- Black Student Priority Removed From Breonna Taylor Scholarships (Inside Higher Ed, 2026-12-04)
-- HUD Probes 28 Colleges for Alleged Racial Housing Discrimination (Inside Higher Ed, 2026-12-04)
-- Austin Peay State University Apologizes for ‘Insensitive’ Response to Noose (Inside Higher Ed, 2026-12-04)
+- Academic integrity in online learning: The advantage is in the data (Higher Ed Dive, 2026-12-07)
+- End of an Era (Inside Higher Ed, 2026-12-07)
+- How ‘Nimble’ SNHU Disrupted Higher Ed (Inside Higher Ed, 2026-12-07)
+- Auburn Board Lands ‘3 Big Blows’ on Faculty, Professors Say (Inside Higher Ed, 2026-12-07)
