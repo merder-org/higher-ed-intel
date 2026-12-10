@@ -1,0 +1,289 @@
+{
+  "schema_version": "6.2",
+  "product": "Higher-Ed Intelligence Brief",
+  "focus": [
+    "Massachusetts higher education",
+    "Community colleges",
+    "Academic Advising research and practice",
+    "Early College and dual enrollment",
+    "Transfer",
+    "Student success",
+    "Affordability",
+    "Workforce policy",
+    "Governance and leadership",
+    "Practical AI in teaching/advising"
+  ],
+  "cadence": "Monday / Wednesday / Friday",
+  "generated_at": "2026-12-10 02:54 ET",
+  "cycle_date": "2026-12-10",
+  "week_of": "2026-12-07",
+  "freshness": {
+    "cycle_date": "2026-12-10",
+    "days_lookback": 5,
+    "cutoff": "2026-12-05 02:54 ET",
+    "new_count": 4,
+    "updated_count": 0
+  },
+  "sections": [
+    "developments_worth_watching",
+    "pattern_im_seeing",
+    "draft_linkedin_briefs_for_editing",
+    "watch_list",
+    "archive"
+  ],
+  "top_signals": [
+    {
+      "id": "01972b368101ed48",
+      "headline": "College Completion Rate Increases for Pandemic-Era Entrants",
+      "source": "Inside Higher Ed",
+      "date": "2026-12-09",
+      "summary": "College Completion Rate Increases for Pandemic-Era Entrants Joshua.Bay Wed, 12/09/2026 - 03:00 AM New National Student Clearinghouse data shows particularly strong gains at community colleges, though disparities in credential attainment persist. Byline(s) Joshua Bay",
+      "observation": "This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.",
+      "why_it_matters": "This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.",
+      "url": "https://www.insidehighered.com/news/student-success/academic-life/2026/12/09/college-completion-rate-increases-pandemic-era",
+      "labels": [
+        "NEW",
+        "COMMUNITY COLLEGE",
+        "WORKFORCE",
+        "STUDENT SUCCESS"
+      ],
+      "score": 31,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    },
+    {
+      "id": "bcba3f8e05f8271b",
+      "headline": "Gains in completion rates",
+      "source": "Community College Daily",
+      "date": "2026-12-09",
+      "summary": "Students who began college during the Covid pandemic are completing credentials at record rates, with community colleges posting some of the largest gains in higher education, according to a new report from the National Student...",
+      "observation": "The part that caught my attention is the operational burden. Student success work does not scale by aspiration alone.",
+      "why_it_matters": "The part that caught my attention is the operational burden. Student success work does not scale by aspiration alone.",
+      "url": "https://www.ccdaily.com/2026/12/gains-in-completion-rates/?utm_source=rss&utm_medium=rss&utm_campaign=gains-in-completion-rates",
+      "labels": [
+        "NEW",
+        "COMMUNITY COLLEGE",
+        "STUDENT SUCCESS"
+      ],
+      "score": 31,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    },
+    {
+      "id": "ed921c240b0fce17",
+      "headline": "Grant support for AI innovations",
+      "source": "Community College Daily",
+      "date": "2026-12-09",
+      "summary": "Five community colleges are among 13 higher education institutions selected for Gates Foundation grants to explore how artificial intelligence (AI) can transform college operations, improve student services and strengthen connections between students and staff. The...",
+      "observation": "The AI conversation is starting to move from novelty toward implementation: governance, training, workload, equity, and the points where human judgment still matters.",
+      "why_it_matters": "The AI conversation is starting to move from novelty toward implementation: governance, training, workload, equity, and the points where human judgment still matters.",
+      "url": "https://www.ccdaily.com/2026/12/grant-support-for-ai-innovations/?utm_source=rss&utm_medium=rss&utm_campaign=grant-support-for-ai-innovations",
+      "labels": [
+        "NEW",
+        "COMMUNITY COLLEGE",
+        "AI"
+      ],
+      "score": 31,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    },
+    {
+      "id": "d5224b1cb889cc8e",
+      "headline": "ABA Accreditation Council Loses Federal Recognition",
+      "source": "Inside Higher Ed",
+      "date": "2026-12-09",
+      "summary": "ABA Accreditation Council Loses Federal Recognition Josh Moody Wed, 12/09/2026 - 07:40 PM As law schools and students pick up the pieces, one key institutional accreditor said it is weighing a move to add oversight of legal programs. Byline(s) Jessica Blake Josh Moody",
+      "observation": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "why_it_matters": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "url": "https://www.insidehighered.com/news/government/student-aid-policy/2026/12/09/aba-accreditation-council-loses-federal-recognition",
+      "labels": [
+        "NEW",
+        "GOVERNANCE",
+        "POLICY"
+      ],
+      "score": 24,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    }
+  ],
+  "research_context": [],
+  "priority_coverage": {
+    "ADVISING": 0,
+    "EARLY COLLEGE": 0
+  },
+  "pattern_this_cycle": "Workforce alignment keeps showing up as a policy ambition. The harder question is whether colleges are being funded for the complexity of delivering it.",
+  "why_this_matters_now": "Workforce alignment keeps showing up as a policy ambition. The harder question is whether colleges are being funded for the complexity of delivering it.",
+  "linkedin_angles": [
+    {
+      "hook": "College Completion Rate Increases for Pandemic-Era Entrants",
+      "angle": "Best post opportunity this cycle",
+      "draft": "College Completion Rate Increases for Pandemic-Era Entrants\n\nCollege Completion Rate Increases for Pandemic-Era Entrants Joshua.Bay Wed, 12/09/2026 - 03:00 AM New National Student Clearinghouse data shows particularly strong gains at community colleges, though disparities in credential attainment persist. Byline(s)...\n\nThis connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.\n\nThe practical test is whether students experience a clearer path and timely human help—not merely another initiative or platform.\n\nSource: https://www.insidehighered.com/news/student-success/academic-life/2026/12/09/college-completion-rate-increases-pandemic-era"
+    }
+  ],
+  "watch_list": [
+    {
+      "id": "4735cad259a08e91",
+      "headline": "N.Y.C. Council Grills 11 Institutions on Campus Sexual Assault",
+      "source": "Inside Higher Ed",
+      "date": "2026-12-09",
+      "url": "https://www.insidehighered.com/news/students/safety/2026/12/09/nyc-council-grills-11-institutions-campus-sexual-assault",
+      "labels": [
+        "POLICY"
+      ],
+      "score": 18
+    },
+    {
+      "id": "aef79ddc7ab2b3f5",
+      "headline": "What’s next for Antioch University as it fights for its independence?",
+      "source": "Higher Ed Dive",
+      "date": "2026-12-09",
+      "url": "https://www.highereddive.com/news/whats-next-for-antioch-university-as-it-fights-for-its-independence/876901/",
+      "labels": [],
+      "score": 14
+    },
+    {
+      "id": "54dddaaf5fd3e813",
+      "headline": "Campus maintenance and safety factor into enrollment decisions, survey finds",
+      "source": "Higher Ed Dive",
+      "date": "2026-12-08",
+      "url": "https://www.highereddive.com/news/campus-maintenance-and-safety-factor-into-enrollment-decisions-survey-find/876621/",
+      "labels": [],
+      "score": 10
+    },
+    {
+      "id": "07873b9e7a67a575",
+      "headline": "Proposed OMB rule would upend scientific research, experts say",
+      "source": "Higher Ed Dive",
+      "date": "2026-12-07",
+      "url": "https://www.highereddive.com/news/proposed-omb-rule-would-upend-scientific-research-experts-say/876381/",
+      "labels": [],
+      "score": 10
+    }
+  ],
+  "archive": [
+    {
+      "label": "Cycle 2026-12-10",
+      "url": "data/archive/2026-12-10.json"
+    },
+    {
+      "label": "Cycle 2026-12-08",
+      "url": "data/archive/2026-12-08.json"
+    },
+    {
+      "label": "Cycle 2026-12-04",
+      "url": "data/archive/2026-12-04.json"
+    },
+    {
+      "label": "Cycle 2026-12-03",
+      "url": "data/archive/2026-12-03.json"
+    },
+    {
+      "label": "Cycle 2026-12-01",
+      "url": "data/archive/2026-12-01.json"
+    },
+    {
+      "label": "Cycle 2026-11-27",
+      "url": "data/archive/2026-11-27.json"
+    },
+    {
+      "label": "Cycle 2026-11-25",
+      "url": "data/archive/2026-11-25.json"
+    },
+    {
+      "label": "Cycle 2026-11-23",
+      "url": "data/archive/2026-11-23.json"
+    },
+    {
+      "label": "Cycle 2026-11-20",
+      "url": "data/archive/2026-11-20.json"
+    },
+    {
+      "label": "Cycle 2026-11-18",
+      "url": "data/archive/2026-11-18.json"
+    },
+    {
+      "label": "Cycle 2026-11-16",
+      "url": "data/archive/2026-11-16.json"
+    },
+    {
+      "label": "Cycle 2026-11-13",
+      "url": "data/archive/2026-11-13.json"
+    },
+    {
+      "label": "Cycle 2026-11-11",
+      "url": "data/archive/2026-11-11.json"
+    },
+    {
+      "label": "Cycle 2026-11-09",
+      "url": "data/archive/2026-11-09.json"
+    },
+    {
+      "label": "Cycle 2026-11-06",
+      "url": "data/archive/2026-11-06.json"
+    },
+    {
+      "label": "Cycle 2026-11-04",
+      "url": "data/archive/2026-11-04.json"
+    },
+    {
+      "label": "Cycle 2026-11-02",
+      "url": "data/archive/2026-11-02.json"
+    },
+    {
+      "label": "Cycle 2026-10-30",
+      "url": "data/archive/2026-10-30.json"
+    },
+    {
+      "label": "Cycle 2026-10-28",
+      "url": "data/archive/2026-10-28.json"
+    },
+    {
+      "label": "Cycle 2026-10-26",
+      "url": "data/archive/2026-10-26.json"
+    },
+    {
+      "label": "Cycle 2026-10-23",
+      "url": "data/archive/2026-10-23.json"
+    }
+  ],
+  "items_considered": 9,
+  "feed_errors": [
+    "Inside Higher Ed: <unknown>:154:29: undefined entity",
+    "EDUCAUSE Student Success: <unknown>:2:1326: not well-formed (invalid token)",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Applying-Career-and-Identity-Development-Theories-in-Advising",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Connectivism-A-Learning-Theory-for-Todays-Academic-Advising",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Intrusive-Advising-101-How-to-be-Intrusive-Without-Intruding",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Intrusive-Advising",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Key-Theories-of-Lev-Vygotsky-and-John-Dewey-Implications-for-Academic-Advising-Theory",
+    "CCRC Advising and Student Supports: no exact publication date: https://ccrc.tc.columbia.edu/publications/advising-student-supports-community-colleges.html",
+    "Massachusetts DESE Announcements: https://www.mass.gov/news/governor-healey-awards-nearly-1-million-to-expand-dual-enrollment-opportunities-for-massachusetts-high-school-students: robots.txt unavailable; monitoring skipped",
+    "Massachusetts DESE Announcements: https://www.mass.gov/news/healey-driscoll-administration-announces-historic-early-college-expansion-creating-nearly-1700-additional-seats-for-high-school-students: robots.txt disallows this resource",
+    "Massachusetts DESE Announcements: https://www.mass.gov/news/healey-driscoll-administration-awards-82-million-to-expand-early-college-programs-across-massachusetts: robots.txt disallows this resource",
+    "Massachusetts DESE Announcements: https://www.mass.gov/news/governor-healey-sets-goal-of-enrolling-100000-early-college-students-by-2036: robots.txt disallows this resource",
+    "Massachusetts DESE Early College: no matching publication links in accessible HTML",
+    "Massachusetts DHE News Releases: no matching publication links in accessible HTML",
+    "Massachusetts DHE Early College: no matching publication links in accessible HTML",
+    "The Mentor: Innovative Scholarship on Academic Advising: robots.txt unavailable; monitoring skipped",
+    "MassINC Early College Research and Policy: no matching publication links in accessible HTML"
+  ],
+  "site": {
+    "public_base_url": "https://merder.org/higher-ed-intel/",
+    "title": "Massachusetts Higher-Ed Intelligence Brief"
+  }
+}

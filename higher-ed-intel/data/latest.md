@@ -1,66 +1,59 @@
-# Higher-Ed Intelligence Brief — 2026-12-08
+# Higher-Ed Intelligence Brief — 2026-12-10
 
-_Generated: 2026-12-08 01:15 ET_
+_Generated: 2026-12-10 02:54 ET_
 
 ## Developments Worth Watching
 
-### Gov. Beshear slams University of Kentucky tech policy draft to ban political activity
-- Source: Higher Ed Dive (2026-12-07)
-- Labels: NEW, GOVERNANCE, POLICY
-- Summary: The draft policy would ban “political activity of any types” on university Wi-Fi and technology, drawing free speech and academic freedom concerns.
-- What caught my attention: The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.
-- Link: https://www.highereddive.com/news/gov-beshear-slams-university-of-kentucky-tech-policy-draft-to-ban-politica/876618/
-
-### Applying futurism to higher ed
-- Source: Community College Daily (2026-12-06)
-- Labels: NEW, COMMUNITY COLLEGE, WORKFORCE
-- Summary: Community colleges have long helped students prepare for what comes next. But in an era of rapid technological change, workforce disruption and economic uncertainty, some leaders say institutions also need to become better at anticipating...
+### College Completion Rate Increases for Pandemic-Era Entrants
+- Source: Inside Higher Ed (2026-12-09)
+- Labels: NEW, COMMUNITY COLLEGE, WORKFORCE, STUDENT SUCCESS
+- Summary: College Completion Rate Increases for Pandemic-Era Entrants Joshua.Bay Wed, 12/09/2026 - 03:00 AM New National Student Clearinghouse data shows particularly strong gains at community colleges, though disparities in credential attainment persist. Byline(s) Joshua Bay
 - What caught my attention: This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.
-- Link: https://www.ccdaily.com/2026/12/applying-futurism-to-higher-ed/?utm_source=rss&utm_medium=rss&utm_campaign=applying-futurism-to-higher-ed
+- Link: https://www.insidehighered.com/news/student-success/academic-life/2026/12/09/college-completion-rate-increases-pandemic-era
 
-### Six tries, one breakthrough
-- Source: Community College Daily (2026-12-07)
-- Labels: NEW, COMMUNITY COLLEGE
-- Summary: For nearly 50 years, Mt. Hood Community College (MHCC) had the same problem: aging facilities and no major local investment to address them. It also had the same result. Six times, voters rejected bond measures...
-- What caught my attention: This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.
-- Link: https://www.ccdaily.com/2026/12/six-tries-one-breakthrough/?utm_source=rss&utm_medium=rss&utm_campaign=six-tries-one-breakthrough
+### Gains in completion rates
+- Source: Community College Daily (2026-12-09)
+- Labels: NEW, COMMUNITY COLLEGE, STUDENT SUCCESS
+- Summary: Students who began college during the Covid pandemic are completing credentials at record rates, with community colleges posting some of the largest gains in higher education, according to a new report from the National Student...
+- What caught my attention: The part that caught my attention is the operational burden. Student success work does not scale by aspiration alone.
+- Link: https://www.ccdaily.com/2026/12/gains-in-completion-rates/?utm_source=rss&utm_medium=rss&utm_campaign=gains-in-completion-rates
 
-### Faculty Push Back Against Wisconsin Transfer Policy
-- Source: Inside Higher Ed (2026-12-07)
-- Labels: NEW, TRANSFER, POLICY
-- Summary: Faculty Push Back Against Wisconsin Transfer Policy Olivia.sanchez Mon, 12/07/2026 - 03:00 AM Universities of Wisconsin professors continue to worry that new standardized general education requirements are overly broad and may create unintended challenges for students. Byline(s) Olivia Sanchez
-- What caught my attention: This is worth watching because transfer reform only becomes real when credits move cleanly, requirements are legible, and advisors have pathways they can actually trust.
-- Link: https://www.insidehighered.com/news/faculty/curriculum/2026/12/07/faculty-push-back-against-wisconsin-transfer-policy
-
-### Preparing Students for Life in the Age of AI
-- Source: Inside Higher Ed (2026-12-07)
-- Labels: NEW, AI
-- Summary: Preparing Students for Life in the Age of AI Joshua.Bay Mon, 12/07/2026 - 03:00 AM At ExcelinEd’s National Summit on Education, speakers examined the implications of artificial intelligence for students’ social development and career readiness. Byline(s) Joshua Bay
+### Grant support for AI innovations
+- Source: Community College Daily (2026-12-09)
+- Labels: NEW, COMMUNITY COLLEGE, AI
+- Summary: Five community colleges are among 13 higher education institutions selected for Gates Foundation grants to explore how artificial intelligence (AI) can transform college operations, improve student services and strengthen connections between students and staff. The...
 - What caught my attention: The AI conversation is starting to move from novelty toward implementation: governance, training, workload, equity, and the points where human judgment still matters.
-- Link: https://www.insidehighered.com/news/student-success/health-wellness/2026/12/07/preparing-students-life-age-ai
+- Link: https://www.ccdaily.com/2026/12/grant-support-for-ai-innovations/?utm_source=rss&utm_medium=rss&utm_campaign=grant-support-for-ai-innovations
+
+### ABA Accreditation Council Loses Federal Recognition
+- Source: Inside Higher Ed (2026-12-09)
+- Labels: NEW, GOVERNANCE, POLICY
+- Summary: ABA Accreditation Council Loses Federal Recognition Josh Moody Wed, 12/09/2026 - 07:40 PM As law schools and students pick up the pieces, one key institutional accreditor said it is weighing a move to add oversight of legal programs. Byline(s) Jessica Blake Josh Moody
+- What caught my attention: The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.
+- Link: https://www.insidehighered.com/news/government/student-aid-policy/2026/12/09/aba-accreditation-council-loses-federal-recognition
 
 ## Pattern I’m Seeing
 
-The most interesting thread this cycle is governance: how decisions get made, who gets heard, and how institutional authority is being tested.
+Workforce alignment keeps showing up as a policy ambition. The harder question is whether colleges are being funded for the complexity of delivering it.
 
 ## Draft LinkedIn Briefs for Editing
 
-### Gov. Beshear slams University of Kentucky tech policy draft to ban political activity
+### College Completion Rate Increases for Pandemic-Era Entrants
 - Angle: Best post opportunity this cycle
 
-Gov. Beshear slams University of Kentucky tech policy draft to ban political activity
+College Completion Rate Increases for Pandemic-Era Entrants
 
-The draft policy would ban “political activity of any types” on university Wi-Fi and technology, drawing free speech and academic freedom concerns.
+College Completion Rate Increases for Pandemic-Era Entrants Joshua.Bay Wed, 12/09/2026 - 03:00 AM New National Student Clearinghouse data shows particularly strong gains at community colleges, though disparities in credential attainment persist. Byline(s)...
 
-The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.
+This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.
 
-The part worth watching is what changes operationally for students and the people who support them.
+The practical test is whether students experience a clearer path and timely human help—not merely another initiative or platform.
 
-Source: https://www.highereddive.com/news/gov-beshear-slams-university-of-kentucky-tech-policy-draft-to-ban-politica/876618/
+Source: https://www.insidehighered.com/news/student-success/academic-life/2026/12/09/college-completion-rate-increases-pandemic-era
 
 ## Watch List
 
-- Academic integrity in online learning: The advantage is in the data (Higher Ed Dive, 2026-12-07)
-- End of an Era (Inside Higher Ed, 2026-12-07)
-- How ‘Nimble’ SNHU Disrupted Higher Ed (Inside Higher Ed, 2026-12-07)
-- Auburn Board Lands ‘3 Big Blows’ on Faculty, Professors Say (Inside Higher Ed, 2026-12-07)
+- N.Y.C. Council Grills 11 Institutions on Campus Sexual Assault (Inside Higher Ed, 2026-12-09)
+- What’s next for Antioch University as it fights for its independence? (Higher Ed Dive, 2026-12-09)
+- Campus maintenance and safety factor into enrollment decisions, survey finds (Higher Ed Dive, 2026-12-08)
+- Proposed OMB rule would upend scientific research, experts say (Higher Ed Dive, 2026-12-07)

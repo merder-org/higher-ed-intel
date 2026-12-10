@@ -14,14 +14,14 @@
     "Practical AI in teaching/advising"
   ],
   "cadence": "Monday / Wednesday / Friday",
-  "generated_at": "2026-12-08 01:15 ET",
-  "cycle_date": "2026-12-08",
+  "generated_at": "2026-12-10 02:54 ET",
+  "cycle_date": "2026-12-10",
   "week_of": "2026-12-07",
   "freshness": {
-    "cycle_date": "2026-12-08",
+    "cycle_date": "2026-12-10",
     "days_lookback": 5,
-    "cutoff": "2026-12-03 01:15 ET",
-    "new_count": 5,
+    "cutoff": "2026-12-05 02:54 ET",
+    "new_count": 4,
     "updated_count": 0
   },
   "sections": [
@@ -33,18 +33,19 @@
   ],
   "top_signals": [
     {
-      "id": "15840300eb987f4a",
-      "headline": "Gov. Beshear slams University of Kentucky tech policy draft to ban political activity",
-      "source": "Higher Ed Dive",
-      "date": "2026-12-07",
-      "summary": "The draft policy would ban “political activity of any types” on university Wi-Fi and technology, drawing free speech and academic freedom concerns.",
-      "observation": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
-      "why_it_matters": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
-      "url": "https://www.highereddive.com/news/gov-beshear-slams-university-of-kentucky-tech-policy-draft-to-ban-politica/876618/",
+      "id": "01972b368101ed48",
+      "headline": "College Completion Rate Increases for Pandemic-Era Entrants",
+      "source": "Inside Higher Ed",
+      "date": "2026-12-09",
+      "summary": "College Completion Rate Increases for Pandemic-Era Entrants Joshua.Bay Wed, 12/09/2026 - 03:00 AM New National Student Clearinghouse data shows particularly strong gains at community colleges, though disparities in credential attainment persist. Byline(s) Joshua Bay",
+      "observation": "This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.",
+      "why_it_matters": "This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.",
+      "url": "https://www.insidehighered.com/news/student-success/academic-life/2026/12/09/college-completion-rate-increases-pandemic-era",
       "labels": [
         "NEW",
-        "GOVERNANCE",
-        "POLICY"
+        "COMMUNITY COLLEGE",
+        "WORKFORCE",
+        "STUDENT SUCCESS"
       ],
       "score": 31,
       "evidence": {
@@ -55,20 +56,20 @@
       "retrieval_method": "rss"
     },
     {
-      "id": "681e67d9bf83d9fe",
-      "headline": "Applying futurism to higher ed",
+      "id": "bcba3f8e05f8271b",
+      "headline": "Gains in completion rates",
       "source": "Community College Daily",
-      "date": "2026-12-06",
-      "summary": "Community colleges have long helped students prepare for what comes next. But in an era of rapid technological change, workforce disruption and economic uncertainty, some leaders say institutions also need to become better at anticipating...",
-      "observation": "This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.",
-      "why_it_matters": "This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.",
-      "url": "https://www.ccdaily.com/2026/12/applying-futurism-to-higher-ed/?utm_source=rss&utm_medium=rss&utm_campaign=applying-futurism-to-higher-ed",
+      "date": "2026-12-09",
+      "summary": "Students who began college during the Covid pandemic are completing credentials at record rates, with community colleges posting some of the largest gains in higher education, according to a new report from the National Student...",
+      "observation": "The part that caught my attention is the operational burden. Student success work does not scale by aspiration alone.",
+      "why_it_matters": "The part that caught my attention is the operational burden. Student success work does not scale by aspiration alone.",
+      "url": "https://www.ccdaily.com/2026/12/gains-in-completion-rates/?utm_source=rss&utm_medium=rss&utm_campaign=gains-in-completion-rates",
       "labels": [
         "NEW",
         "COMMUNITY COLLEGE",
-        "WORKFORCE"
+        "STUDENT SUCCESS"
       ],
-      "score": 29,
+      "score": 31,
       "evidence": {
         "findings": [],
         "methods": [],
@@ -77,19 +78,20 @@
       "retrieval_method": "rss"
     },
     {
-      "id": "cd613a14cf2d434e",
-      "headline": "Six tries, one breakthrough",
+      "id": "ed921c240b0fce17",
+      "headline": "Grant support for AI innovations",
       "source": "Community College Daily",
-      "date": "2026-12-07",
-      "summary": "For nearly 50 years, Mt. Hood Community College (MHCC) had the same problem: aging facilities and no major local investment to address them. It also had the same result. Six times, voters rejected bond measures...",
-      "observation": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
-      "why_it_matters": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
-      "url": "https://www.ccdaily.com/2026/12/six-tries-one-breakthrough/?utm_source=rss&utm_medium=rss&utm_campaign=six-tries-one-breakthrough",
+      "date": "2026-12-09",
+      "summary": "Five community colleges are among 13 higher education institutions selected for Gates Foundation grants to explore how artificial intelligence (AI) can transform college operations, improve student services and strengthen connections between students and staff. The...",
+      "observation": "The AI conversation is starting to move from novelty toward implementation: governance, training, workload, equity, and the points where human judgment still matters.",
+      "why_it_matters": "The AI conversation is starting to move from novelty toward implementation: governance, training, workload, equity, and the points where human judgment still matters.",
+      "url": "https://www.ccdaily.com/2026/12/grant-support-for-ai-innovations/?utm_source=rss&utm_medium=rss&utm_campaign=grant-support-for-ai-innovations",
       "labels": [
         "NEW",
-        "COMMUNITY COLLEGE"
+        "COMMUNITY COLLEGE",
+        "AI"
       ],
-      "score": 27,
+      "score": 31,
       "evidence": {
         "findings": [],
         "methods": [],
@@ -98,41 +100,20 @@
       "retrieval_method": "rss"
     },
     {
-      "id": "8879af7268538bdc",
-      "headline": "Faculty Push Back Against Wisconsin Transfer Policy",
+      "id": "d5224b1cb889cc8e",
+      "headline": "ABA Accreditation Council Loses Federal Recognition",
       "source": "Inside Higher Ed",
-      "date": "2026-12-07",
-      "summary": "Faculty Push Back Against Wisconsin Transfer Policy Olivia.sanchez Mon, 12/07/2026 - 03:00 AM Universities of Wisconsin professors continue to worry that new standardized general education requirements are overly broad and may create unintended challenges for students. Byline(s) Olivia Sanchez",
-      "observation": "This is worth watching because transfer reform only becomes real when credits move cleanly, requirements are legible, and advisors have pathways they can actually trust.",
-      "why_it_matters": "This is worth watching because transfer reform only becomes real when credits move cleanly, requirements are legible, and advisors have pathways they can actually trust.",
-      "url": "https://www.insidehighered.com/news/faculty/curriculum/2026/12/07/faculty-push-back-against-wisconsin-transfer-policy",
+      "date": "2026-12-09",
+      "summary": "ABA Accreditation Council Loses Federal Recognition Josh Moody Wed, 12/09/2026 - 07:40 PM As law schools and students pick up the pieces, one key institutional accreditor said it is weighing a move to add oversight of legal programs. Byline(s) Jessica Blake Josh Moody",
+      "observation": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "why_it_matters": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "url": "https://www.insidehighered.com/news/government/student-aid-policy/2026/12/09/aba-accreditation-council-loses-federal-recognition",
       "labels": [
         "NEW",
-        "TRANSFER",
+        "GOVERNANCE",
         "POLICY"
       ],
       "score": 24,
-      "evidence": {
-        "findings": [],
-        "methods": [],
-        "limitations": []
-      },
-      "retrieval_method": "rss"
-    },
-    {
-      "id": "d806044dbdad0611",
-      "headline": "Preparing Students for Life in the Age of AI",
-      "source": "Inside Higher Ed",
-      "date": "2026-12-07",
-      "summary": "Preparing Students for Life in the Age of AI Joshua.Bay Mon, 12/07/2026 - 03:00 AM At ExcelinEd’s National Summit on Education, speakers examined the implications of artificial intelligence for students’ social development and career readiness. Byline(s) Joshua Bay",
-      "observation": "The AI conversation is starting to move from novelty toward implementation: governance, training, workload, equity, and the points where human judgment still matters.",
-      "why_it_matters": "The AI conversation is starting to move from novelty toward implementation: governance, training, workload, equity, and the points where human judgment still matters.",
-      "url": "https://www.insidehighered.com/news/student-success/health-wellness/2026/12/07/preparing-students-life-age-ai",
-      "labels": [
-        "NEW",
-        "AI"
-      ],
-      "score": 18,
       "evidence": {
         "findings": [],
         "methods": [],
@@ -146,54 +127,60 @@
     "ADVISING": 0,
     "EARLY COLLEGE": 0
   },
-  "pattern_this_cycle": "The most interesting thread this cycle is governance: how decisions get made, who gets heard, and how institutional authority is being tested.",
-  "why_this_matters_now": "The most interesting thread this cycle is governance: how decisions get made, who gets heard, and how institutional authority is being tested.",
+  "pattern_this_cycle": "Workforce alignment keeps showing up as a policy ambition. The harder question is whether colleges are being funded for the complexity of delivering it.",
+  "why_this_matters_now": "Workforce alignment keeps showing up as a policy ambition. The harder question is whether colleges are being funded for the complexity of delivering it.",
   "linkedin_angles": [
     {
-      "hook": "Gov. Beshear slams University of Kentucky tech policy draft to ban political activity",
+      "hook": "College Completion Rate Increases for Pandemic-Era Entrants",
       "angle": "Best post opportunity this cycle",
-      "draft": "Gov. Beshear slams University of Kentucky tech policy draft to ban political activity\n\nThe draft policy would ban “political activity of any types” on university Wi-Fi and technology, drawing free speech and academic freedom concerns.\n\nThe larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.\n\nThe part worth watching is what changes operationally for students and the people who support them.\n\nSource: https://www.highereddive.com/news/gov-beshear-slams-university-of-kentucky-tech-policy-draft-to-ban-politica/876618/"
+      "draft": "College Completion Rate Increases for Pandemic-Era Entrants\n\nCollege Completion Rate Increases for Pandemic-Era Entrants Joshua.Bay Wed, 12/09/2026 - 03:00 AM New National Student Clearinghouse data shows particularly strong gains at community colleges, though disparities in credential attainment persist. Byline(s)...\n\nThis connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.\n\nThe practical test is whether students experience a clearer path and timely human help—not merely another initiative or platform.\n\nSource: https://www.insidehighered.com/news/student-success/academic-life/2026/12/09/college-completion-rate-increases-pandemic-era"
     }
   ],
   "watch_list": [
     {
-      "id": "bd8d289a87166131",
-      "headline": "Academic integrity in online learning: The advantage is in the data",
-      "source": "Higher Ed Dive",
-      "date": "2026-12-07",
-      "url": "https://www.highereddive.com/spons/academic-integrity-in-online-learning-the-advantage-is-in-the-data/875943/",
-      "labels": [],
+      "id": "4735cad259a08e91",
+      "headline": "N.Y.C. Council Grills 11 Institutions on Campus Sexual Assault",
+      "source": "Inside Higher Ed",
+      "date": "2026-12-09",
+      "url": "https://www.insidehighered.com/news/students/safety/2026/12/09/nyc-council-grills-11-institutions-campus-sexual-assault",
+      "labels": [
+        "POLICY"
+      ],
       "score": 18
     },
     {
-      "id": "87917afb0a711fa2",
-      "headline": "End of an Era",
-      "source": "Inside Higher Ed",
-      "date": "2026-12-07",
-      "url": "https://www.insidehighered.com/opinion/columns/tough-love/2026/12/07/few-thoughts-sale-chronicle-column",
+      "id": "aef79ddc7ab2b3f5",
+      "headline": "What’s next for Antioch University as it fights for its independence?",
+      "source": "Higher Ed Dive",
+      "date": "2026-12-09",
+      "url": "https://www.highereddive.com/news/whats-next-for-antioch-university-as-it-fights-for-its-independence/876901/",
       "labels": [],
       "score": 14
     },
     {
-      "id": "abd7210dae2d225c",
-      "headline": "How ‘Nimble’ SNHU Disrupted Higher Ed",
-      "source": "Inside Higher Ed",
-      "date": "2026-12-07",
-      "url": "https://www.insidehighered.com/news/tech-innovation/teaching-learning/2026/12/07/how-nimble-snhu-disrupted-higher-ed",
+      "id": "54dddaaf5fd3e813",
+      "headline": "Campus maintenance and safety factor into enrollment decisions, survey finds",
+      "source": "Higher Ed Dive",
+      "date": "2026-12-08",
+      "url": "https://www.highereddive.com/news/campus-maintenance-and-safety-factor-into-enrollment-decisions-survey-find/876621/",
       "labels": [],
-      "score": 14
+      "score": 10
     },
     {
-      "id": "094b9eb14a00cb04",
-      "headline": "Auburn Board Lands ‘3 Big Blows’ on Faculty, Professors Say",
-      "source": "Inside Higher Ed",
+      "id": "07873b9e7a67a575",
+      "headline": "Proposed OMB rule would upend scientific research, experts say",
+      "source": "Higher Ed Dive",
       "date": "2026-12-07",
-      "url": "https://www.insidehighered.com/news/faculty/tenure/2026/12/07/auburn-lands-3-big-blows-faculty-professors-say",
+      "url": "https://www.highereddive.com/news/proposed-omb-rule-would-upend-scientific-research-experts-say/876381/",
       "labels": [],
-      "score": 14
+      "score": 10
     }
   ],
   "archive": [
+    {
+      "label": "Cycle 2026-12-10",
+      "url": "data/archive/2026-12-10.json"
+    },
     {
       "label": "Cycle 2026-12-08",
       "url": "data/archive/2026-12-08.json"
@@ -273,15 +260,11 @@
     {
       "label": "Cycle 2026-10-23",
       "url": "data/archive/2026-10-23.json"
-    },
-    {
-      "label": "Cycle 2026-10-21",
-      "url": "data/archive/2026-10-21.json"
     }
   ],
-  "items_considered": 15,
+  "items_considered": 9,
   "feed_errors": [
-    "Inside Higher Ed: <unknown>:231:43: undefined entity",
+    "Inside Higher Ed: <unknown>:154:29: undefined entity",
     "EDUCAUSE Student Success: <unknown>:2:1326: not well-formed (invalid token)",
     "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Applying-Career-and-Identity-Development-Theories-in-Advising",
     "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Connectivism-A-Learning-Theory-for-Todays-Academic-Advising",
@@ -296,6 +279,7 @@
     "Massachusetts DESE Early College: no matching publication links in accessible HTML",
     "Massachusetts DHE News Releases: no matching publication links in accessible HTML",
     "Massachusetts DHE Early College: no matching publication links in accessible HTML",
+    "The Mentor: Innovative Scholarship on Academic Advising: robots.txt unavailable; monitoring skipped",
     "MassINC Early College Research and Policy: no matching publication links in accessible HTML"
   ],
   "site": {
