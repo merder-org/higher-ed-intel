@@ -1,59 +1,61 @@
-# Higher-Ed Intelligence Brief — 2026-12-10
+# Higher-Ed Intelligence Brief — 2026-12-12
 
-_Generated: 2026-12-10 02:54 ET_
+_Generated: 2026-12-12 04:55 ET_
 
 ## Developments Worth Watching
 
-### College Completion Rate Increases for Pandemic-Era Entrants
-- Source: Inside Higher Ed (2026-12-09)
-- Labels: NEW, COMMUNITY COLLEGE, WORKFORCE, STUDENT SUCCESS
-- Summary: College Completion Rate Increases for Pandemic-Era Entrants Joshua.Bay Wed, 12/09/2026 - 03:00 AM New National Student Clearinghouse data shows particularly strong gains at community colleges, though disparities in credential attainment persist. Byline(s) Joshua Bay
-- What caught my attention: This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.
-- Link: https://www.insidehighered.com/news/student-success/academic-life/2026/12/09/college-completion-rate-increases-pandemic-era
-
-### Gains in completion rates
-- Source: Community College Daily (2026-12-09)
-- Labels: NEW, COMMUNITY COLLEGE, STUDENT SUCCESS
-- Summary: Students who began college during the Covid pandemic are completing credentials at record rates, with community colleges posting some of the largest gains in higher education, according to a new report from the National Student...
-- What caught my attention: The part that caught my attention is the operational burden. Student success work does not scale by aspiration alone.
-- Link: https://www.ccdaily.com/2026/12/gains-in-completion-rates/?utm_source=rss&utm_medium=rss&utm_campaign=gains-in-completion-rates
-
-### Grant support for AI innovations
-- Source: Community College Daily (2026-12-09)
-- Labels: NEW, COMMUNITY COLLEGE, AI
-- Summary: Five community colleges are among 13 higher education institutions selected for Gates Foundation grants to explore how artificial intelligence (AI) can transform college operations, improve student services and strengthen connections between students and staff. The...
-- What caught my attention: The AI conversation is starting to move from novelty toward implementation: governance, training, workload, equity, and the points where human judgment still matters.
-- Link: https://www.ccdaily.com/2026/12/grant-support-for-ai-innovations/?utm_source=rss&utm_medium=rss&utm_campaign=grant-support-for-ai-innovations
-
-### ABA Accreditation Council Loses Federal Recognition
-- Source: Inside Higher Ed (2026-12-09)
-- Labels: NEW, GOVERNANCE, POLICY
-- Summary: ABA Accreditation Council Loses Federal Recognition Josh Moody Wed, 12/09/2026 - 07:40 PM As law schools and students pick up the pieces, one key institutional accreditor said it is weighing a move to add oversight of legal programs. Byline(s) Jessica Blake Josh Moody
+### What’s Right and Wrong with FIRE’s Statement on Academic Freedom
+- Source: Inside Higher Ed (2026-12-11)
+- Labels: NEW, GOVERNANCE
+- Summary: What’s Right and Wrong with FIRE’s Statement on Academic Freedom Sara Brady Fri, 12/11/2026 - 03:00 AM My larger concerns are about FIRE’s willingness to embrace institutional and government control over higher education and undermine the faculty. Byline(s) John K. Wilson What’s Right and Wrong with FIRE’s Statement on Academic Freedom Sara Brady Fri, 12/11/2026 - 03:00 AM My larger concerns are about FIRE’s...
 - What caught my attention: The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.
-- Link: https://www.insidehighered.com/news/government/student-aid-policy/2026/12/09/aba-accreditation-council-loses-federal-recognition
+- Link: https://www.insidehighered.com/opinion/columns/debatable-ideas/2026/12/11/right-and-wrong-fires-statement-academic-freedom
+
+### Wide-ranging changes coming to accreditation
+- Source: Community College Daily (2026-12-10)
+- Labels: NEW, TRANSFER, GOVERNANCE, POLICY
+- Summary: Students transferring between colleges could face fewer obstacles in getting their previously earned credits accepted under new federal accreditation regulations that shift more responsibility to institutions to explain why they reject transfer credits. U.S. Education...
+- What caught my attention: The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.
+- Link: https://www.ccdaily.com/2026/12/wide-ranging-changes-in-trumps-accreditation-overall/?utm_source=rss&utm_medium=rss&utm_campaign=wide-ranging-changes-in-trumps-accreditation-overall
+
+### DataPoints: Don’t forget students’ other expenses
+- Source: Community College Daily (2026-12-10)
+- Labels: NEW, COMMUNITY COLLEGE, AFFORDABILITY
+- Summary: Community colleges remain one of the most affordable paths to higher education, but tuition and fees tell only part of the story. According to the College Board, average tuition and fees at public two-year colleges...
+- What caught my attention: This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.
+- Link: https://www.ccdaily.com/2026/12/datapoints-dont-forget-students-other-expenses/?utm_source=rss&utm_medium=rss&utm_campaign=datapoints-dont-forget-students-other-expenses
+
+### University of Oregon to cut 143 positions as part of $63.3M budget plan
+- Source: Higher Ed Dive (2026-12-10)
+- Labels: NEW, POLICY
+- Summary: The public flagship will also put several graduate programs “on indefinite pause” and roll back support for new students pursuing certain degrees.
+- What caught my attention: This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.
+- Link: https://www.highereddive.com/news/university-of-oregon-to-cut-143-positions-as-part-of-633m-budget-plan/877026/
 
 ## Pattern I’m Seeing
 
-Workforce alignment keeps showing up as a policy ambition. The harder question is whether colleges are being funded for the complexity of delivering it.
+The most interesting thread this cycle is governance: how decisions get made, who gets heard, and how institutional authority is being tested.
+
+Transfer and advising continue to belong in the same conversation. Pathways do not help much unless someone can explain them clearly to students.
 
 ## Draft LinkedIn Briefs for Editing
 
-### College Completion Rate Increases for Pandemic-Era Entrants
+### What’s Right and Wrong with FIRE’s Statement on Academic Freedom
 - Angle: Best post opportunity this cycle
 
-College Completion Rate Increases for Pandemic-Era Entrants
+What’s Right and Wrong with FIRE’s Statement on Academic Freedom
 
-College Completion Rate Increases for Pandemic-Era Entrants Joshua.Bay Wed, 12/09/2026 - 03:00 AM New National Student Clearinghouse data shows particularly strong gains at community colleges, though disparities in credential attainment persist. Byline(s)...
+What’s Right and Wrong with FIRE’s Statement on Academic Freedom Sara Brady Fri, 12/11/2026 - 03:00 AM My larger concerns are about FIRE’s willingness to embrace institutional and government control over higher education and undermine the faculty. Byline(s)...
 
-This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.
+The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.
 
-The practical test is whether students experience a clearer path and timely human help—not merely another initiative or platform.
+The part worth watching is what changes operationally for students and the people who support them.
 
-Source: https://www.insidehighered.com/news/student-success/academic-life/2026/12/09/college-completion-rate-increases-pandemic-era
+Source: https://www.insidehighered.com/opinion/columns/debatable-ideas/2026/12/11/right-and-wrong-fires-statement-academic-freedom
 
 ## Watch List
 
-- N.Y.C. Council Grills 11 Institutions on Campus Sexual Assault (Inside Higher Ed, 2026-12-09)
-- What’s next for Antioch University as it fights for its independence? (Higher Ed Dive, 2026-12-09)
-- Campus maintenance and safety factor into enrollment decisions, survey finds (Higher Ed Dive, 2026-12-08)
-- Proposed OMB rule would upend scientific research, experts say (Higher Ed Dive, 2026-12-07)
+- SUNY Canton ‘Failed’ to Stop Professor Who Improved Grades for Money (Inside Higher Ed, 2026-12-11)
+- Bennington College hit with accreditation warning over finances (Higher Ed Dive, 2026-12-10)
+- Preparing Students for a Changing World (Inside Higher Ed, 2026-12-11)
+- Pennsylvania lawmakers unveil plan to save Commonwealth University’s Mansfield campus (Higher Ed Dive, 2026-12-11)

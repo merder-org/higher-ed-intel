@@ -1,0 +1,286 @@
+{
+  "schema_version": "6.2",
+  "product": "Higher-Ed Intelligence Brief",
+  "focus": [
+    "Massachusetts higher education",
+    "Community colleges",
+    "Academic Advising research and practice",
+    "Early College and dual enrollment",
+    "Transfer",
+    "Student success",
+    "Affordability",
+    "Workforce policy",
+    "Governance and leadership",
+    "Practical AI in teaching/advising"
+  ],
+  "cadence": "Monday / Wednesday / Friday",
+  "generated_at": "2026-12-12 04:55 ET",
+  "cycle_date": "2026-12-12",
+  "week_of": "2026-12-07",
+  "freshness": {
+    "cycle_date": "2026-12-12",
+    "days_lookback": 5,
+    "cutoff": "2026-12-07 04:55 ET",
+    "new_count": 4,
+    "updated_count": 0
+  },
+  "sections": [
+    "developments_worth_watching",
+    "pattern_im_seeing",
+    "draft_linkedin_briefs_for_editing",
+    "watch_list",
+    "archive"
+  ],
+  "top_signals": [
+    {
+      "id": "dfe4b4a091ecc6c2",
+      "headline": "What’s Right and Wrong with FIRE’s Statement on Academic Freedom",
+      "source": "Inside Higher Ed",
+      "date": "2026-12-11",
+      "summary": "What’s Right and Wrong with FIRE’s Statement on Academic Freedom Sara Brady Fri, 12/11/2026 - 03:00 AM My larger concerns are about FIRE’s willingness to embrace institutional and government control over higher education and undermine the faculty. Byline(s) John K. Wilson What’s Right and Wrong with FIRE’s Statement on Academic Freedom Sara Brady Fri, 12/11/2026 - 03:00 AM My larger concerns are about FIRE’s...",
+      "observation": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "why_it_matters": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "url": "https://www.insidehighered.com/opinion/columns/debatable-ideas/2026/12/11/right-and-wrong-fires-statement-academic-freedom",
+      "labels": [
+        "NEW",
+        "GOVERNANCE"
+      ],
+      "score": 27,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    },
+    {
+      "id": "88658c84e38837fc",
+      "headline": "Wide-ranging changes coming to accreditation",
+      "source": "Community College Daily",
+      "date": "2026-12-10",
+      "summary": "Students transferring between colleges could face fewer obstacles in getting their previously earned credits accepted under new federal accreditation regulations that shift more responsibility to institutions to explain why they reject transfer credits. U.S. Education...",
+      "observation": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "why_it_matters": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "url": "https://www.ccdaily.com/2026/12/wide-ranging-changes-in-trumps-accreditation-overall/?utm_source=rss&utm_medium=rss&utm_campaign=wide-ranging-changes-in-trumps-accreditation-overall",
+      "labels": [
+        "NEW",
+        "TRANSFER",
+        "GOVERNANCE",
+        "POLICY"
+      ],
+      "score": 26,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    },
+    {
+      "id": "4f4416f01293f386",
+      "headline": "DataPoints: Don’t forget students’ other expenses",
+      "source": "Community College Daily",
+      "date": "2026-12-10",
+      "summary": "Community colleges remain one of the most affordable paths to higher education, but tuition and fees tell only part of the story. According to the College Board, average tuition and fees at public two-year colleges...",
+      "observation": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
+      "why_it_matters": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
+      "url": "https://www.ccdaily.com/2026/12/datapoints-dont-forget-students-other-expenses/?utm_source=rss&utm_medium=rss&utm_campaign=datapoints-dont-forget-students-other-expenses",
+      "labels": [
+        "NEW",
+        "COMMUNITY COLLEGE",
+        "AFFORDABILITY"
+      ],
+      "score": 23,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    },
+    {
+      "id": "10f54411c72809cc",
+      "headline": "University of Oregon to cut 143 positions as part of $63.3M budget plan",
+      "source": "Higher Ed Dive",
+      "date": "2026-12-10",
+      "summary": "The public flagship will also put several graduate programs “on indefinite pause” and roll back support for new students pursuing certain degrees.",
+      "observation": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
+      "why_it_matters": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
+      "url": "https://www.highereddive.com/news/university-of-oregon-to-cut-143-positions-as-part-of-633m-budget-plan/877026/",
+      "labels": [
+        "NEW",
+        "POLICY"
+      ],
+      "score": 21,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    }
+  ],
+  "research_context": [],
+  "priority_coverage": {
+    "ADVISING": 0,
+    "EARLY COLLEGE": 0
+  },
+  "pattern_this_cycle": "The most interesting thread this cycle is governance: how decisions get made, who gets heard, and how institutional authority is being tested.\n\nTransfer and advising continue to belong in the same conversation. Pathways do not help much unless someone can explain them clearly to students.",
+  "why_this_matters_now": "The most interesting thread this cycle is governance: how decisions get made, who gets heard, and how institutional authority is being tested.\n\nTransfer and advising continue to belong in the same conversation. Pathways do not help much unless someone can explain them clearly to students.",
+  "linkedin_angles": [
+    {
+      "hook": "What’s Right and Wrong with FIRE’s Statement on Academic Freedom",
+      "angle": "Best post opportunity this cycle",
+      "draft": "What’s Right and Wrong with FIRE’s Statement on Academic Freedom\n\nWhat’s Right and Wrong with FIRE’s Statement on Academic Freedom Sara Brady Fri, 12/11/2026 - 03:00 AM My larger concerns are about FIRE’s willingness to embrace institutional and government control over higher education and undermine the faculty. Byline(s)...\n\nThe larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.\n\nThe part worth watching is what changes operationally for students and the people who support them.\n\nSource: https://www.insidehighered.com/opinion/columns/debatable-ideas/2026/12/11/right-and-wrong-fires-statement-academic-freedom"
+    }
+  ],
+  "watch_list": [
+    {
+      "id": "8806940078bf0eb5",
+      "headline": "SUNY Canton ‘Failed’ to Stop Professor Who Improved Grades for Money",
+      "source": "Inside Higher Ed",
+      "date": "2026-12-11",
+      "url": "https://www.insidehighered.com/news/faculty/teaching/2026/12/11/suny-canton-professor-boosted-grades-money",
+      "labels": [],
+      "score": 18
+    },
+    {
+      "id": "f18f6d0e0a65c247",
+      "headline": "Bennington College hit with accreditation warning over finances",
+      "source": "Higher Ed Dive",
+      "date": "2026-12-10",
+      "url": "https://www.highereddive.com/news/bennington-college-hit-with-accreditation-warning-over-finances/877025/",
+      "labels": [
+        "GOVERNANCE"
+      ],
+      "score": 16
+    },
+    {
+      "id": "a41fe18c20ec7b38",
+      "headline": "Preparing Students for a Changing World",
+      "source": "Inside Higher Ed",
+      "date": "2026-12-11",
+      "url": "https://www.insidehighered.com/news/student-success/college-experience/2026/12/11/preparing-students-changing-world",
+      "labels": [],
+      "score": 14
+    },
+    {
+      "id": "cd814f3f665291c9",
+      "headline": "Pennsylvania lawmakers unveil plan to save Commonwealth University’s Mansfield campus",
+      "source": "Higher Ed Dive",
+      "date": "2026-12-11",
+      "url": "https://www.highereddive.com/news/pennsylvania-lawmakers-unveil-plan-to-save-commonwealth-universitys-mansfi/877151/",
+      "labels": [],
+      "score": 14
+    }
+  ],
+  "archive": [
+    {
+      "label": "Cycle 2026-12-12",
+      "url": "data/archive/2026-12-12.json"
+    },
+    {
+      "label": "Cycle 2026-12-10",
+      "url": "data/archive/2026-12-10.json"
+    },
+    {
+      "label": "Cycle 2026-12-08",
+      "url": "data/archive/2026-12-08.json"
+    },
+    {
+      "label": "Cycle 2026-12-04",
+      "url": "data/archive/2026-12-04.json"
+    },
+    {
+      "label": "Cycle 2026-12-03",
+      "url": "data/archive/2026-12-03.json"
+    },
+    {
+      "label": "Cycle 2026-12-01",
+      "url": "data/archive/2026-12-01.json"
+    },
+    {
+      "label": "Cycle 2026-11-27",
+      "url": "data/archive/2026-11-27.json"
+    },
+    {
+      "label": "Cycle 2026-11-25",
+      "url": "data/archive/2026-11-25.json"
+    },
+    {
+      "label": "Cycle 2026-11-23",
+      "url": "data/archive/2026-11-23.json"
+    },
+    {
+      "label": "Cycle 2026-11-20",
+      "url": "data/archive/2026-11-20.json"
+    },
+    {
+      "label": "Cycle 2026-11-18",
+      "url": "data/archive/2026-11-18.json"
+    },
+    {
+      "label": "Cycle 2026-11-16",
+      "url": "data/archive/2026-11-16.json"
+    },
+    {
+      "label": "Cycle 2026-11-13",
+      "url": "data/archive/2026-11-13.json"
+    },
+    {
+      "label": "Cycle 2026-11-11",
+      "url": "data/archive/2026-11-11.json"
+    },
+    {
+      "label": "Cycle 2026-11-09",
+      "url": "data/archive/2026-11-09.json"
+    },
+    {
+      "label": "Cycle 2026-11-06",
+      "url": "data/archive/2026-11-06.json"
+    },
+    {
+      "label": "Cycle 2026-11-04",
+      "url": "data/archive/2026-11-04.json"
+    },
+    {
+      "label": "Cycle 2026-11-02",
+      "url": "data/archive/2026-11-02.json"
+    },
+    {
+      "label": "Cycle 2026-10-30",
+      "url": "data/archive/2026-10-30.json"
+    },
+    {
+      "label": "Cycle 2026-10-28",
+      "url": "data/archive/2026-10-28.json"
+    },
+    {
+      "label": "Cycle 2026-10-26",
+      "url": "data/archive/2026-10-26.json"
+    }
+  ],
+  "items_considered": 8,
+  "feed_errors": [
+    "EDUCAUSE Student Success: <unknown>:2:1326: not well-formed (invalid token)",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Applying-Career-and-Identity-Development-Theories-in-Advising",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Connectivism-A-Learning-Theory-for-Todays-Academic-Advising",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Intrusive-Advising-101-How-to-be-Intrusive-Without-Intruding",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Intrusive-Advising",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Key-Theories-of-Lev-Vygotsky-and-John-Dewey-Implications-for-Academic-Advising-Theory",
+    "CCRC Advising and Student Supports: no exact publication date: https://ccrc.tc.columbia.edu/publications/advising-student-supports-community-colleges.html",
+    "Massachusetts DESE Announcements: https://www.mass.gov/news/governor-healey-awards-nearly-1-million-to-expand-dual-enrollment-opportunities-for-massachusetts-high-school-students: robots.txt unavailable; monitoring skipped",
+    "Massachusetts DESE Announcements: https://www.mass.gov/news/healey-driscoll-administration-announces-historic-early-college-expansion-creating-nearly-1700-additional-seats-for-high-school-students: robots.txt disallows this resource",
+    "Massachusetts DESE Announcements: https://www.mass.gov/news/healey-driscoll-administration-awards-82-million-to-expand-early-college-programs-across-massachusetts: robots.txt disallows this resource",
+    "Massachusetts DESE Announcements: https://www.mass.gov/news/governor-healey-sets-goal-of-enrolling-100000-early-college-students-by-2036: robots.txt disallows this resource",
+    "Massachusetts DESE Early College: no matching publication links in accessible HTML",
+    "Massachusetts DHE News Releases: no matching publication links in accessible HTML",
+    "Massachusetts DHE Early College: no matching publication links in accessible HTML",
+    "The Mentor: Innovative Scholarship on Academic Advising: robots.txt unavailable; monitoring skipped",
+    "MassINC Early College Research and Policy: no matching publication links in accessible HTML"
+  ],
+  "site": {
+    "public_base_url": "https://merder.org/higher-ed-intel/",
+    "title": "Massachusetts Higher-Ed Intelligence Brief"
+  }
+}

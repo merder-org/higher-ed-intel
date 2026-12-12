@@ -14,13 +14,13 @@
     "Practical AI in teaching/advising"
   ],
   "cadence": "Monday / Wednesday / Friday",
-  "generated_at": "2026-12-10 02:54 ET",
-  "cycle_date": "2026-12-10",
+  "generated_at": "2026-12-12 04:55 ET",
+  "cycle_date": "2026-12-12",
   "week_of": "2026-12-07",
   "freshness": {
-    "cycle_date": "2026-12-10",
+    "cycle_date": "2026-12-12",
     "days_lookback": 5,
-    "cutoff": "2026-12-05 02:54 ET",
+    "cutoff": "2026-12-07 04:55 ET",
     "new_count": 4,
     "updated_count": 0
   },
@@ -33,87 +33,85 @@
   ],
   "top_signals": [
     {
-      "id": "01972b368101ed48",
-      "headline": "College Completion Rate Increases for Pandemic-Era Entrants",
+      "id": "dfe4b4a091ecc6c2",
+      "headline": "What’s Right and Wrong with FIRE’s Statement on Academic Freedom",
       "source": "Inside Higher Ed",
-      "date": "2026-12-09",
-      "summary": "College Completion Rate Increases for Pandemic-Era Entrants Joshua.Bay Wed, 12/09/2026 - 03:00 AM New National Student Clearinghouse data shows particularly strong gains at community colleges, though disparities in credential attainment persist. Byline(s) Joshua Bay",
-      "observation": "This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.",
-      "why_it_matters": "This connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.",
-      "url": "https://www.insidehighered.com/news/student-success/academic-life/2026/12/09/college-completion-rate-increases-pandemic-era",
-      "labels": [
-        "NEW",
-        "COMMUNITY COLLEGE",
-        "WORKFORCE",
-        "STUDENT SUCCESS"
-      ],
-      "score": 31,
-      "evidence": {
-        "findings": [],
-        "methods": [],
-        "limitations": []
-      },
-      "retrieval_method": "rss"
-    },
-    {
-      "id": "bcba3f8e05f8271b",
-      "headline": "Gains in completion rates",
-      "source": "Community College Daily",
-      "date": "2026-12-09",
-      "summary": "Students who began college during the Covid pandemic are completing credentials at record rates, with community colleges posting some of the largest gains in higher education, according to a new report from the National Student...",
-      "observation": "The part that caught my attention is the operational burden. Student success work does not scale by aspiration alone.",
-      "why_it_matters": "The part that caught my attention is the operational burden. Student success work does not scale by aspiration alone.",
-      "url": "https://www.ccdaily.com/2026/12/gains-in-completion-rates/?utm_source=rss&utm_medium=rss&utm_campaign=gains-in-completion-rates",
-      "labels": [
-        "NEW",
-        "COMMUNITY COLLEGE",
-        "STUDENT SUCCESS"
-      ],
-      "score": 31,
-      "evidence": {
-        "findings": [],
-        "methods": [],
-        "limitations": []
-      },
-      "retrieval_method": "rss"
-    },
-    {
-      "id": "ed921c240b0fce17",
-      "headline": "Grant support for AI innovations",
-      "source": "Community College Daily",
-      "date": "2026-12-09",
-      "summary": "Five community colleges are among 13 higher education institutions selected for Gates Foundation grants to explore how artificial intelligence (AI) can transform college operations, improve student services and strengthen connections between students and staff. The...",
-      "observation": "The AI conversation is starting to move from novelty toward implementation: governance, training, workload, equity, and the points where human judgment still matters.",
-      "why_it_matters": "The AI conversation is starting to move from novelty toward implementation: governance, training, workload, equity, and the points where human judgment still matters.",
-      "url": "https://www.ccdaily.com/2026/12/grant-support-for-ai-innovations/?utm_source=rss&utm_medium=rss&utm_campaign=grant-support-for-ai-innovations",
-      "labels": [
-        "NEW",
-        "COMMUNITY COLLEGE",
-        "AI"
-      ],
-      "score": 31,
-      "evidence": {
-        "findings": [],
-        "methods": [],
-        "limitations": []
-      },
-      "retrieval_method": "rss"
-    },
-    {
-      "id": "d5224b1cb889cc8e",
-      "headline": "ABA Accreditation Council Loses Federal Recognition",
-      "source": "Inside Higher Ed",
-      "date": "2026-12-09",
-      "summary": "ABA Accreditation Council Loses Federal Recognition Josh Moody Wed, 12/09/2026 - 07:40 PM As law schools and students pick up the pieces, one key institutional accreditor said it is weighing a move to add oversight of legal programs. Byline(s) Jessica Blake Josh Moody",
+      "date": "2026-12-11",
+      "summary": "What’s Right and Wrong with FIRE’s Statement on Academic Freedom Sara Brady Fri, 12/11/2026 - 03:00 AM My larger concerns are about FIRE’s willingness to embrace institutional and government control over higher education and undermine the faculty. Byline(s) John K. Wilson What’s Right and Wrong with FIRE’s Statement on Academic Freedom Sara Brady Fri, 12/11/2026 - 03:00 AM My larger concerns are about FIRE’s...",
       "observation": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
       "why_it_matters": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
-      "url": "https://www.insidehighered.com/news/government/student-aid-policy/2026/12/09/aba-accreditation-council-loses-federal-recognition",
+      "url": "https://www.insidehighered.com/opinion/columns/debatable-ideas/2026/12/11/right-and-wrong-fires-statement-academic-freedom",
       "labels": [
         "NEW",
+        "GOVERNANCE"
+      ],
+      "score": 27,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    },
+    {
+      "id": "88658c84e38837fc",
+      "headline": "Wide-ranging changes coming to accreditation",
+      "source": "Community College Daily",
+      "date": "2026-12-10",
+      "summary": "Students transferring between colleges could face fewer obstacles in getting their previously earned credits accepted under new federal accreditation regulations that shift more responsibility to institutions to explain why they reject transfer credits. U.S. Education...",
+      "observation": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "why_it_matters": "The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.",
+      "url": "https://www.ccdaily.com/2026/12/wide-ranging-changes-in-trumps-accreditation-overall/?utm_source=rss&utm_medium=rss&utm_campaign=wide-ranging-changes-in-trumps-accreditation-overall",
+      "labels": [
+        "NEW",
+        "TRANSFER",
         "GOVERNANCE",
         "POLICY"
       ],
-      "score": 24,
+      "score": 26,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    },
+    {
+      "id": "4f4416f01293f386",
+      "headline": "DataPoints: Don’t forget students’ other expenses",
+      "source": "Community College Daily",
+      "date": "2026-12-10",
+      "summary": "Community colleges remain one of the most affordable paths to higher education, but tuition and fees tell only part of the story. According to the College Board, average tuition and fees at public two-year colleges...",
+      "observation": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
+      "why_it_matters": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
+      "url": "https://www.ccdaily.com/2026/12/datapoints-dont-forget-students-other-expenses/?utm_source=rss&utm_medium=rss&utm_campaign=datapoints-dont-forget-students-other-expenses",
+      "labels": [
+        "NEW",
+        "COMMUNITY COLLEGE",
+        "AFFORDABILITY"
+      ],
+      "score": 23,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    },
+    {
+      "id": "10f54411c72809cc",
+      "headline": "University of Oregon to cut 143 positions as part of $63.3M budget plan",
+      "source": "Higher Ed Dive",
+      "date": "2026-12-10",
+      "summary": "The public flagship will also put several graduate programs “on indefinite pause” and roll back support for new students pursuing certain degrees.",
+      "observation": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
+      "why_it_matters": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
+      "url": "https://www.highereddive.com/news/university-of-oregon-to-cut-143-positions-as-part-of-633m-budget-plan/877026/",
+      "labels": [
+        "NEW",
+        "POLICY"
+      ],
+      "score": 21,
       "evidence": {
         "findings": [],
         "methods": [],
@@ -127,56 +125,60 @@
     "ADVISING": 0,
     "EARLY COLLEGE": 0
   },
-  "pattern_this_cycle": "Workforce alignment keeps showing up as a policy ambition. The harder question is whether colleges are being funded for the complexity of delivering it.",
-  "why_this_matters_now": "Workforce alignment keeps showing up as a policy ambition. The harder question is whether colleges are being funded for the complexity of delivering it.",
+  "pattern_this_cycle": "The most interesting thread this cycle is governance: how decisions get made, who gets heard, and how institutional authority is being tested.\n\nTransfer and advising continue to belong in the same conversation. Pathways do not help much unless someone can explain them clearly to students.",
+  "why_this_matters_now": "The most interesting thread this cycle is governance: how decisions get made, who gets heard, and how institutional authority is being tested.\n\nTransfer and advising continue to belong in the same conversation. Pathways do not help much unless someone can explain them clearly to students.",
   "linkedin_angles": [
     {
-      "hook": "College Completion Rate Increases for Pandemic-Era Entrants",
+      "hook": "What’s Right and Wrong with FIRE’s Statement on Academic Freedom",
       "angle": "Best post opportunity this cycle",
-      "draft": "College Completion Rate Increases for Pandemic-Era Entrants\n\nCollege Completion Rate Increases for Pandemic-Era Entrants Joshua.Bay Wed, 12/09/2026 - 03:00 AM New National Student Clearinghouse data shows particularly strong gains at community colleges, though disparities in credential attainment persist. Byline(s)...\n\nThis connects to a familiar tension: colleges are being asked to respond quickly to workforce needs, but the staffing and support infrastructure often lags behind the rhetoric.\n\nThe practical test is whether students experience a clearer path and timely human help—not merely another initiative or platform.\n\nSource: https://www.insidehighered.com/news/student-success/academic-life/2026/12/09/college-completion-rate-increases-pandemic-era"
+      "draft": "What’s Right and Wrong with FIRE’s Statement on Academic Freedom\n\nWhat’s Right and Wrong with FIRE’s Statement on Academic Freedom Sara Brady Fri, 12/11/2026 - 03:00 AM My larger concerns are about FIRE’s willingness to embrace institutional and government control over higher education and undermine the faculty. Byline(s)...\n\nThe larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.\n\nThe part worth watching is what changes operationally for students and the people who support them.\n\nSource: https://www.insidehighered.com/opinion/columns/debatable-ideas/2026/12/11/right-and-wrong-fires-statement-academic-freedom"
     }
   ],
   "watch_list": [
     {
-      "id": "4735cad259a08e91",
-      "headline": "N.Y.C. Council Grills 11 Institutions on Campus Sexual Assault",
+      "id": "8806940078bf0eb5",
+      "headline": "SUNY Canton ‘Failed’ to Stop Professor Who Improved Grades for Money",
       "source": "Inside Higher Ed",
-      "date": "2026-12-09",
-      "url": "https://www.insidehighered.com/news/students/safety/2026/12/09/nyc-council-grills-11-institutions-campus-sexual-assault",
-      "labels": [
-        "POLICY"
-      ],
+      "date": "2026-12-11",
+      "url": "https://www.insidehighered.com/news/faculty/teaching/2026/12/11/suny-canton-professor-boosted-grades-money",
+      "labels": [],
       "score": 18
     },
     {
-      "id": "aef79ddc7ab2b3f5",
-      "headline": "What’s next for Antioch University as it fights for its independence?",
+      "id": "f18f6d0e0a65c247",
+      "headline": "Bennington College hit with accreditation warning over finances",
       "source": "Higher Ed Dive",
-      "date": "2026-12-09",
-      "url": "https://www.highereddive.com/news/whats-next-for-antioch-university-as-it-fights-for-its-independence/876901/",
+      "date": "2026-12-10",
+      "url": "https://www.highereddive.com/news/bennington-college-hit-with-accreditation-warning-over-finances/877025/",
+      "labels": [
+        "GOVERNANCE"
+      ],
+      "score": 16
+    },
+    {
+      "id": "a41fe18c20ec7b38",
+      "headline": "Preparing Students for a Changing World",
+      "source": "Inside Higher Ed",
+      "date": "2026-12-11",
+      "url": "https://www.insidehighered.com/news/student-success/college-experience/2026/12/11/preparing-students-changing-world",
       "labels": [],
       "score": 14
     },
     {
-      "id": "54dddaaf5fd3e813",
-      "headline": "Campus maintenance and safety factor into enrollment decisions, survey finds",
+      "id": "cd814f3f665291c9",
+      "headline": "Pennsylvania lawmakers unveil plan to save Commonwealth University’s Mansfield campus",
       "source": "Higher Ed Dive",
-      "date": "2026-12-08",
-      "url": "https://www.highereddive.com/news/campus-maintenance-and-safety-factor-into-enrollment-decisions-survey-find/876621/",
+      "date": "2026-12-11",
+      "url": "https://www.highereddive.com/news/pennsylvania-lawmakers-unveil-plan-to-save-commonwealth-universitys-mansfi/877151/",
       "labels": [],
-      "score": 10
-    },
-    {
-      "id": "07873b9e7a67a575",
-      "headline": "Proposed OMB rule would upend scientific research, experts say",
-      "source": "Higher Ed Dive",
-      "date": "2026-12-07",
-      "url": "https://www.highereddive.com/news/proposed-omb-rule-would-upend-scientific-research-experts-say/876381/",
-      "labels": [],
-      "score": 10
+      "score": 14
     }
   ],
   "archive": [
+    {
+      "label": "Cycle 2026-12-12",
+      "url": "data/archive/2026-12-12.json"
+    },
     {
       "label": "Cycle 2026-12-10",
       "url": "data/archive/2026-12-10.json"
@@ -256,15 +258,10 @@
     {
       "label": "Cycle 2026-10-26",
       "url": "data/archive/2026-10-26.json"
-    },
-    {
-      "label": "Cycle 2026-10-23",
-      "url": "data/archive/2026-10-23.json"
     }
   ],
-  "items_considered": 9,
+  "items_considered": 8,
   "feed_errors": [
-    "Inside Higher Ed: <unknown>:154:29: undefined entity",
     "EDUCAUSE Student Success: <unknown>:2:1326: not well-formed (invalid token)",
     "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Applying-Career-and-Identity-Development-Theories-in-Advising",
     "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Connectivism-A-Learning-Theory-for-Todays-Academic-Advising",
