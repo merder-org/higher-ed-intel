@@ -1,61 +1,66 @@
-# Higher-Ed Intelligence Brief — 2026-12-12
+# Higher-Ed Intelligence Brief — 2026-12-15
 
-_Generated: 2026-12-12 04:55 ET_
+_Generated: 2026-12-15 09:25 ET_
 
 ## Developments Worth Watching
 
-### What’s Right and Wrong with FIRE’s Statement on Academic Freedom
-- Source: Inside Higher Ed (2026-12-11)
-- Labels: NEW, GOVERNANCE
-- Summary: What’s Right and Wrong with FIRE’s Statement on Academic Freedom Sara Brady Fri, 12/11/2026 - 03:00 AM My larger concerns are about FIRE’s willingness to embrace institutional and government control over higher education and undermine the faculty. Byline(s) John K. Wilson What’s Right and Wrong with FIRE’s Statement on Academic Freedom Sara Brady Fri, 12/11/2026 - 03:00 AM My larger concerns are about FIRE’s...
-- What caught my attention: The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.
-- Link: https://www.insidehighered.com/opinion/columns/debatable-ideas/2026/12/11/right-and-wrong-fires-statement-academic-freedom
+### Ivy Tech looks to reshape student success via $25M AI initiative
+- Source: Community College Daily (2026-12-13)
+- Labels: NEW, COMMUNITY COLLEGE, WORKFORCE, STUDENT SUCCESS, AI
+- Summary: Ivy Tech Community College will use a $25 million grant from Lilly Endowment Inc. to launch an ambitious initiative that will use artificial intelligence (AI) to improve student success, strengthen workforce preparation and expand educational...
+- What caught my attention: The strategic issue is not simply whether colleges can react faster to AI. It is whether they can distinguish durable capabilities from short-lived employer demand while giving students guidance that remains useful after the current tool cycle.
+- Link: https://www.ccdaily.com/2026/12/ivy-tech-looks-to-reshape-student-success-via-25m-ai-initiative/?utm_source=rss&utm_medium=rss&utm_campaign=ivy-tech-looks-to-reshape-student-success-via-25m-ai-initiative
 
-### Wide-ranging changes coming to accreditation
-- Source: Community College Daily (2026-12-10)
-- Labels: NEW, TRANSFER, GOVERNANCE, POLICY
-- Summary: Students transferring between colleges could face fewer obstacles in getting their previously earned credits accepted under new federal accreditation regulations that shift more responsibility to institutions to explain why they reject transfer credits. U.S. Education...
-- What caught my attention: The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.
-- Link: https://www.ccdaily.com/2026/12/wide-ranging-changes-in-trumps-accreditation-overall/?utm_source=rss&utm_medium=rss&utm_campaign=wide-ranging-changes-in-trumps-accreditation-overall
-
-### DataPoints: Don’t forget students’ other expenses
-- Source: Community College Daily (2026-12-10)
-- Labels: NEW, COMMUNITY COLLEGE, AFFORDABILITY
-- Summary: Community colleges remain one of the most affordable paths to higher education, but tuition and fees tell only part of the story. According to the College Board, average tuition and fees at public two-year colleges...
+### DOL announces next round of SCCTG funding
+- Source: Community College Daily (2026-12-14)
+- Labels: NEW, COMMUNITY COLLEGE
+- Summary: The U.S. Department of Labor (DOL) opened on Monday the next competition for the Strengthening Community Colleges Training Grants (SCCTG) program. The deadline for submitting applications is February 12. This competition marks the seventh grant...
 - What caught my attention: This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.
-- Link: https://www.ccdaily.com/2026/12/datapoints-dont-forget-students-other-expenses/?utm_source=rss&utm_medium=rss&utm_campaign=datapoints-dont-forget-students-other-expenses
+- Link: https://www.ccdaily.com/2026/12/dol-announces-next-round-of-scctg-funding/?utm_source=rss&utm_medium=rss&utm_campaign=dol-announces-next-round-of-scctg-funding
 
-### University of Oregon to cut 143 positions as part of $63.3M budget plan
-- Source: Higher Ed Dive (2026-12-10)
-- Labels: NEW, POLICY
-- Summary: The public flagship will also put several graduate programs “on indefinite pause” and roll back support for new students pursuing certain degrees.
-- What caught my attention: This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.
-- Link: https://www.highereddive.com/news/university-of-oregon-to-cut-143-positions-as-part-of-633m-budget-plan/877026/
+### The Student Success Outlook for 2027
+- Source: Inside Higher Ed (2026-12-15)
+- Labels: NEW, STUDENT SUCCESS
+- Summary: The Student Success Outlook for 2027 Joshua.Bay Tue, 12/15/2026 - 03:00 AM Two experts discuss how colleges can translate institutional commitments into practice, in everything from advancing financial wellness to embedding career readiness. Byline(s) Joshua Bay The Student Success Outlook for 2027 Joshua.Bay Tue, 12/15/2026 - 03:00 AM Two experts discuss how colleges can translate institutional commitments into...
+- What caught my attention: The part that caught my attention is the operational burden. Student success work does not scale by aspiration alone.
+- Link: https://www.insidehighered.com/news/student-success/college-experience/2026/12/15/student-success-outlook-2027
+
+## Older Research for Context
+
+### Dual Enrollment as an Interorganizational Field: Defining and Redefining Organizational Boundaries Between High School and College
+- Background research, published 2026-08 — CCRC Dual Enrollment
+- Summary: Dual enrollment, in which students earn college credit during high school, is shifting the higher education landscape, particularly at community colleges, where dual enrollment students now represent one fifth of enrollees. To facilitate dual enrollment programming, actors from a partner high school and college must navigate decisions for staffing courses, supporting students, and investing resources.
+- Evidence and implications: Source finding: The paper finds that legitimizing and supporting the dual enrollment partnership requires some actors to expand or reenvision their roles, while others redefine boundaries between the high school and college. Method reported: Drawing on organizational theory and data from 81 interviews and site visits at three community colleges and their partner high schools in Texas, this working paper examines how school and college actors navigate boundaries between their organizations and make decisions about resources to support dual enrollment students and courses. Study limitations are not specified in the accessible text; applicability needs checking. Practical question (editorial): what do the reported changes require of high school/college partners, credit alignment and student supports?
+- Link: https://ccrc.tc.columbia.edu/publications/dual-enrollment-interorganizational-field.html
+
+### Dual Enrollment Momentum Metrics: Leading Indicators for Program Improvement
+- Background research, published 2026-05 — CCRC Dual Enrollment
+- Summary: As dual enrollment participation grows—reaching an estimated 2.8 million students in 2023-24—practitioners and policymakers require validated, timely student success metrics to support the improvement of dual enrollment programming as an effective on-ramp to college and career.
+- Evidence and implications: Source finding: The authors find that dual enrollment momentum metrics are strong predictors of postsecondary outcomes, though the strength varies depending on the metric and outcome: Lower credit thresholds and gateway English completion are stronger predictors of college enrollment, whereas higher credit thresholds and gateway math completion are stronger predictors of college completion and reduced time to a bachelor’s degree. Method reported: Drawing on longitudinal data from four states, analysis in the report tests three types of metrics capturing college coursetaking in high school: credit accumulation (e.g., 6+ or 15+ credits completed), completion of college math or English, and completion of a college credential in high school. Study limitations are not specified in the accessible text; applicability needs checking. Practical question (editorial): what do the reported changes require of high school/college partners, credit alignment and student supports?
+- Link: https://ccrc.tc.columbia.edu/publications/dual-enrollment-momentum-metrics.html
 
 ## Pattern I’m Seeing
 
-The most interesting thread this cycle is governance: how decisions get made, who gets heard, and how institutional authority is being tested.
-
-Transfer and advising continue to belong in the same conversation. Pathways do not help much unless someone can explain them clearly to students.
+Workforce alignment keeps showing up as a policy ambition. The harder question is whether colleges are being funded for the complexity of delivering it.
 
 ## Draft LinkedIn Briefs for Editing
 
-### What’s Right and Wrong with FIRE’s Statement on Academic Freedom
+### Ivy Tech looks to reshape student success via $25M AI initiative
 - Angle: Best post opportunity this cycle
 
-What’s Right and Wrong with FIRE’s Statement on Academic Freedom
+Ivy Tech looks to reshape student success via $25M AI initiative
 
-What’s Right and Wrong with FIRE’s Statement on Academic Freedom Sara Brady Fri, 12/11/2026 - 03:00 AM My larger concerns are about FIRE’s willingness to embrace institutional and government control over higher education and undermine the faculty. Byline(s)...
+Ivy Tech Community College will use a $25 million grant from Lilly Endowment Inc. to launch an ambitious initiative that will use artificial intelligence (AI) to improve student success, strengthen workforce preparation and expand educational...
 
-The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.
+The strategic issue is not simply whether colleges can react faster to AI. It is whether they can distinguish durable capabilities from short-lived employer demand while giving students guidance that remains useful after the current tool cycle.
 
-The part worth watching is what changes operationally for students and the people who support them.
+The practical test is whether students experience a clearer path and timely human help—not merely another initiative or platform.
 
-Source: https://www.insidehighered.com/opinion/columns/debatable-ideas/2026/12/11/right-and-wrong-fires-statement-academic-freedom
+Source: https://www.ccdaily.com/2026/12/ivy-tech-looks-to-reshape-student-success-via-25m-ai-initiative/?utm_source=rss&utm_medium=rss&utm_campaign=ivy-tech-looks-to-reshape-student-success-via-25m-ai-initiative
 
 ## Watch List
 
-- SUNY Canton ‘Failed’ to Stop Professor Who Improved Grades for Money (Inside Higher Ed, 2026-12-11)
-- Bennington College hit with accreditation warning over finances (Higher Ed Dive, 2026-12-10)
-- Preparing Students for a Changing World (Inside Higher Ed, 2026-12-11)
-- Pennsylvania lawmakers unveil plan to save Commonwealth University’s Mansfield campus (Higher Ed Dive, 2026-12-11)
+- Community colleges are where an apprenticeship becomes a degree (Community College Daily, 2026-12-14)
+- State funding for community colleges rises 7.5% (Community College Daily, 2026-12-13)
+- Missouri Debates College Funding Formulas With Huge Deficit Looming (Inside Higher Ed, 2026-12-15)
+- What Does AI Literacy Mean? (Inside Higher Ed, 2026-12-15)
