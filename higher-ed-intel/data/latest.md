@@ -1,66 +1,61 @@
-# Higher-Ed Intelligence Brief — 2026-12-15
+# Higher-Ed Intelligence Brief — 2026-12-16
 
-_Generated: 2026-12-15 09:25 ET_
+_Generated: 2026-12-16 19:36 ET_
 
 ## Developments Worth Watching
 
-### Ivy Tech looks to reshape student success via $25M AI initiative
-- Source: Community College Daily (2026-12-13)
-- Labels: NEW, COMMUNITY COLLEGE, WORKFORCE, STUDENT SUCCESS, AI
-- Summary: Ivy Tech Community College will use a $25 million grant from Lilly Endowment Inc. to launch an ambitious initiative that will use artificial intelligence (AI) to improve student success, strengthen workforce preparation and expand educational...
-- What caught my attention: The strategic issue is not simply whether colleges can react faster to AI. It is whether they can distinguish durable capabilities from short-lived employer demand while giving students guidance that remains useful after the current tool cycle.
-- Link: https://www.ccdaily.com/2026/12/ivy-tech-looks-to-reshape-student-success-via-25m-ai-initiative/?utm_source=rss&utm_medium=rss&utm_campaign=ivy-tech-looks-to-reshape-student-success-via-25m-ai-initiative
+### Workforce Pell: Delivering on the promise of good jobs
+- Source: Community College Daily (2026-12-16)
+- Labels: NEW, COMMUNITY COLLEGE, WORKFORCE, AFFORDABILITY, POLICY
+- Summary: Duke Energy relies on North Carolina community colleges to help fill its workforce pipeline, with about 40% of its new electrical line workers coming from partner colleges. With the expansion of federal Pell grants to...
+- What caught my attention: This is now an implementation story rather than a policy announcement. The useful questions are which programs qualify, how quickly colleges can build compliant offerings, and whether students receive enough guidance to judge short-term credentials well.
+- Link: https://www.ccdaily.com/2026/12/workforce-pell-delivering-on-the-promise-of-good-jobs/?utm_source=rss&utm_medium=rss&utm_campaign=workforce-pell-delivering-on-the-promise-of-good-jobs
 
-### DOL announces next round of SCCTG funding
-- Source: Community College Daily (2026-12-14)
-- Labels: NEW, COMMUNITY COLLEGE
-- Summary: The U.S. Department of Labor (DOL) opened on Monday the next competition for the Strengthening Community Colleges Training Grants (SCCTG) program. The deadline for submitting applications is February 12. This competition marks the seventh grant...
-- What caught my attention: This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.
-- Link: https://www.ccdaily.com/2026/12/dol-announces-next-round-of-scctg-funding/?utm_source=rss&utm_medium=rss&utm_campaign=dol-announces-next-round-of-scctg-funding
+### Measure what you mean: Rethinking dual-enrollment success
+- Source: Community College Daily (2026-12-15)
+- Labels: NEW, COMMUNITY COLLEGE, EARLY COLLEGE
+- Summary: Dual enrollment continues to grow across the United States. In September 2026, the Community College Research Center (CCRC) reported that approximately 3.1 million high school students took college courses in 2024-25, a 24% increase in...
+- What caught my attention: The accessible source does not report a measurable effectiveness finding. Study methods are not specified in the accessible text. Study limitations are not specified in the accessible text; applicability needs checking. Practical question (editorial): what do the reported changes require of high school/college partners, credit alignment and student supports?
+- Link: https://www.ccdaily.com/2026/12/measure-what-you-mean-rethinking-dual-enrollment-success/?utm_source=rss&utm_medium=rss&utm_campaign=measure-what-you-mean-rethinking-dual-enrollment-success
 
-### The Student Success Outlook for 2027
-- Source: Inside Higher Ed (2026-12-15)
-- Labels: NEW, STUDENT SUCCESS
-- Summary: The Student Success Outlook for 2027 Joshua.Bay Tue, 12/15/2026 - 03:00 AM Two experts discuss how colleges can translate institutional commitments into practice, in everything from advancing financial wellness to embedding career readiness. Byline(s) Joshua Bay The Student Success Outlook for 2027 Joshua.Bay Tue, 12/15/2026 - 03:00 AM Two experts discuss how colleges can translate institutional commitments into...
-- What caught my attention: The part that caught my attention is the operational burden. Student success work does not scale by aspiration alone.
-- Link: https://www.insidehighered.com/news/student-success/college-experience/2026/12/15/student-success-outlook-2027
+### Stockton Should Restore Segal’s Message
+- Source: Inside Higher Ed (2026-12-16)
+- Labels: NEW, GOVERNANCE
+- Summary: Stockton Should Restore Segal’s Message sara.custer@in… Wed, 12/16/2026 - 02:12 PM The Raz Segal case is a failure of leadership to defend academic freedom in the face of donor criticism. Byline(s) Letters to the Editor
+- What caught my attention: The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.
+- Link: https://www.insidehighered.com/opinion/letters/2026/12/16/stockton-should-restore-segals-message
 
-## Older Research for Context
-
-### Dual Enrollment as an Interorganizational Field: Defining and Redefining Organizational Boundaries Between High School and College
-- Background research, published 2026-08 — CCRC Dual Enrollment
-- Summary: Dual enrollment, in which students earn college credit during high school, is shifting the higher education landscape, particularly at community colleges, where dual enrollment students now represent one fifth of enrollees. To facilitate dual enrollment programming, actors from a partner high school and college must navigate decisions for staffing courses, supporting students, and investing resources.
-- Evidence and implications: Source finding: The paper finds that legitimizing and supporting the dual enrollment partnership requires some actors to expand or reenvision their roles, while others redefine boundaries between the high school and college. Method reported: Drawing on organizational theory and data from 81 interviews and site visits at three community colleges and their partner high schools in Texas, this working paper examines how school and college actors navigate boundaries between their organizations and make decisions about resources to support dual enrollment students and courses. Study limitations are not specified in the accessible text; applicability needs checking. Practical question (editorial): what do the reported changes require of high school/college partners, credit alignment and student supports?
-- Link: https://ccrc.tc.columbia.edu/publications/dual-enrollment-interorganizational-field.html
-
-### Dual Enrollment Momentum Metrics: Leading Indicators for Program Improvement
-- Background research, published 2026-05 — CCRC Dual Enrollment
-- Summary: As dual enrollment participation grows—reaching an estimated 2.8 million students in 2023-24—practitioners and policymakers require validated, timely student success metrics to support the improvement of dual enrollment programming as an effective on-ramp to college and career.
-- Evidence and implications: Source finding: The authors find that dual enrollment momentum metrics are strong predictors of postsecondary outcomes, though the strength varies depending on the metric and outcome: Lower credit thresholds and gateway English completion are stronger predictors of college enrollment, whereas higher credit thresholds and gateway math completion are stronger predictors of college completion and reduced time to a bachelor’s degree. Method reported: Drawing on longitudinal data from four states, analysis in the report tests three types of metrics capturing college coursetaking in high school: credit accumulation (e.g., 6+ or 15+ credits completed), completion of college math or English, and completion of a college credential in high school. Study limitations are not specified in the accessible text; applicability needs checking. Practical question (editorial): what do the reported changes require of high school/college partners, credit alignment and student supports?
-- Link: https://ccrc.tc.columbia.edu/publications/dual-enrollment-momentum-metrics.html
+### SUNY Moves to Protect Learning in the AI Era
+- Source: Inside Higher Ed (2026-12-16)
+- Labels: NEW, WORKFORCE, LEADERSHIP
+- Summary: SUNY Moves to Protect Learning in the AI Era Joshua.Bay Wed, 12/16/2026 - 03:00 AM Chancellor John B. King Jr. said new systemwide expectations aim to preserve foundational academic skills while preparing students for an AI-enabled workforce. Byline(s) Joshua Bay
+- What caught my attention: The larger issue here is how power is being exercised inside higher education institutions, especially when boards, presidents, politics, donors, faculty, and public scrutiny collide.
+- Link: https://www.insidehighered.com/news/student-success/academic-life/2026/12/16/suny-moves-protect-learning-ai-era
 
 ## Pattern I’m Seeing
+
+Early College coverage this cycle includes a dated development. Its implications should be read against the reported partnership, credit and support arrangements.
 
 Workforce alignment keeps showing up as a policy ambition. The harder question is whether colleges are being funded for the complexity of delivering it.
 
 ## Draft LinkedIn Briefs for Editing
 
-### Ivy Tech looks to reshape student success via $25M AI initiative
+### Workforce Pell: Delivering on the promise of good jobs
 - Angle: Best post opportunity this cycle
 
-Ivy Tech looks to reshape student success via $25M AI initiative
+Workforce Pell: Delivering on the promise of good jobs
 
-Ivy Tech Community College will use a $25 million grant from Lilly Endowment Inc. to launch an ambitious initiative that will use artificial intelligence (AI) to improve student success, strengthen workforce preparation and expand educational...
+Duke Energy relies on North Carolina community colleges to help fill its workforce pipeline, with about 40% of its new electrical line workers coming from partner colleges. With the expansion of federal Pell grants to...
 
-The strategic issue is not simply whether colleges can react faster to AI. It is whether they can distinguish durable capabilities from short-lived employer demand while giving students guidance that remains useful after the current tool cycle.
+This is now an implementation story rather than a policy announcement. The useful questions are which programs qualify, how quickly colleges can build compliant offerings, and whether students receive enough guidance to judge short-term credentials well.
 
-The practical test is whether students experience a clearer path and timely human help—not merely another initiative or platform.
+For community colleges, the question is whether the implementation capacity matches the ambition.
 
-Source: https://www.ccdaily.com/2026/12/ivy-tech-looks-to-reshape-student-success-via-25m-ai-initiative/?utm_source=rss&utm_medium=rss&utm_campaign=ivy-tech-looks-to-reshape-student-success-via-25m-ai-initiative
+Source: https://www.ccdaily.com/2026/12/workforce-pell-delivering-on-the-promise-of-good-jobs/?utm_source=rss&utm_medium=rss&utm_campaign=workforce-pell-delivering-on-the-promise-of-good-jobs
 
 ## Watch List
 
-- Community colleges are where an apprenticeship becomes a degree (Community College Daily, 2026-12-14)
-- State funding for community colleges rises 7.5% (Community College Daily, 2026-12-13)
-- Missouri Debates College Funding Formulas With Huge Deficit Looming (Inside Higher Ed, 2026-12-15)
-- What Does AI Literacy Mean? (Inside Higher Ed, 2026-12-15)
+- What happens when community-based colleges can’t educate more nurses? (Community College Daily, 2026-12-15)
+- Higher Ed’s Year in 6 Charts (Inside Higher Ed, 2026-12-16)
+- Wage Suppression Adds to Academic Gender Pay Gap (Inside Higher Ed, 2026-12-16)
+- Happy Higher Education Holidays (Inside Higher Ed, 2026-12-16)
