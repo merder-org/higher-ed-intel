@@ -1,0 +1,246 @@
+{
+  "schema_version": "6.2",
+  "product": "Higher-Ed Intelligence Brief",
+  "focus": [
+    "Massachusetts higher education",
+    "Community colleges",
+    "Academic Advising research and practice",
+    "Early College and dual enrollment",
+    "Transfer",
+    "Student success",
+    "Affordability",
+    "Workforce policy",
+    "Governance and leadership",
+    "Practical AI in teaching/advising"
+  ],
+  "cadence": "Monday / Wednesday / Friday",
+  "generated_at": "2026-12-18 17:26 ET",
+  "cycle_date": "2026-12-18",
+  "week_of": "2026-12-14",
+  "freshness": {
+    "cycle_date": "2026-12-18",
+    "days_lookback": 5,
+    "cutoff": "2026-12-13 17:26 ET",
+    "new_count": 2,
+    "updated_count": 0
+  },
+  "sections": [
+    "developments_worth_watching",
+    "pattern_im_seeing",
+    "draft_linkedin_briefs_for_editing",
+    "watch_list",
+    "archive"
+  ],
+  "top_signals": [
+    {
+      "id": "b1ffa47c152033e1",
+      "headline": "Top 10 CC Daily articles of 2026",
+      "source": "Community College Daily",
+      "date": "2026-12-17",
+      "summary": "Below are the 10 most-read CC Daily articles for 2026. There was plenty of interest in policy and politics around federal grants, Workforce Pell and workforce education, and commentary on college leadership. New grant opportunity...",
+      "observation": "This is now an implementation story rather than a policy announcement. The useful questions are which programs qualify, how quickly colleges can build compliant offerings, and whether students receive enough guidance to judge short-term credentials well.",
+      "why_it_matters": "This is now an implementation story rather than a policy announcement. The useful questions are which programs qualify, how quickly colleges can build compliant offerings, and whether students receive enough guidance to judge short-term credentials well.",
+      "url": "https://www.ccdaily.com/2026/12/top-10-cc-daily-articles-of-2026/?utm_source=rss&utm_medium=rss&utm_campaign=top-10-cc-daily-articles-of-2026",
+      "labels": [
+        "NEW",
+        "WORKFORCE",
+        "AFFORDABILITY",
+        "LEADERSHIP",
+        "POLICY"
+      ],
+      "score": 34,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    },
+    {
+      "id": "fa59fa0b07ae9a63",
+      "headline": "Washington Watch: Congress passes Farm Bill with $20M grant program for community colleges",
+      "source": "Community College Daily",
+      "date": "2026-12-18",
+      "summary": "In a significant legislative victory for community colleges, the Senate on Friday voted 88-9 to pass the Farm, Food and National Security Act of 2026, following House passage last week by a vote of 376-43....",
+      "observation": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
+      "why_it_matters": "This seems less like a one-off story than a small sign of the pressure now being placed on colleges to do more, explain more, and absorb more complexity.",
+      "url": "https://www.ccdaily.com/2026/12/washington-watch-congress-passes-farm-bill-with-20m-grant-program-for-community-colleges/?utm_source=rss&utm_medium=rss&utm_campaign=washington-watch-congress-passes-farm-bill-with-20m-grant-program-for-community-colleges",
+      "labels": [
+        "NEW",
+        "COMMUNITY COLLEGE"
+      ],
+      "score": 27,
+      "evidence": {
+        "findings": [],
+        "methods": [],
+        "limitations": []
+      },
+      "retrieval_method": "rss"
+    }
+  ],
+  "research_context": [],
+  "priority_coverage": {
+    "ADVISING": 0,
+    "EARLY COLLEGE": 0
+  },
+  "pattern_this_cycle": "The most interesting thread this cycle is governance: how decisions get made, who gets heard, and how institutional authority is being tested.\n\nWorkforce alignment keeps showing up as a policy ambition. The harder question is whether colleges are being funded for the complexity of delivering it.",
+  "why_this_matters_now": "The most interesting thread this cycle is governance: how decisions get made, who gets heard, and how institutional authority is being tested.\n\nWorkforce alignment keeps showing up as a policy ambition. The harder question is whether colleges are being funded for the complexity of delivering it.",
+  "linkedin_angles": [
+    {
+      "hook": "Top 10 CC Daily articles of 2026",
+      "angle": "Best post opportunity this cycle",
+      "draft": "Top 10 CC Daily articles of 2026\n\nBelow are the 10 most-read CC Daily articles for 2026. There was plenty of interest in policy and politics around federal grants, Workforce Pell and workforce education, and commentary on college leadership. New grant opportunity...\n\nThis is now an implementation story rather than a policy announcement. The useful questions are which programs qualify, how quickly colleges can build compliant offerings, and whether students receive enough guidance to judge short-term credentials well.\n\nThe part worth watching is what changes operationally for students and the people who support them.\n\nSource: https://www.ccdaily.com/2026/12/top-10-cc-daily-articles-of-2026/?utm_source=rss&utm_medium=rss&utm_campaign=top-10-cc-daily-articles-of-2026"
+    }
+  ],
+  "watch_list": [
+    {
+      "id": "bc895753840ebf07",
+      "headline": "In California, work-based learning on the rise for dual-enrollment students",
+      "source": "Community College Daily",
+      "date": "2026-12-17",
+      "url": "https://www.ccdaily.com/2026/12/in-california-work-based-learning-on-the-rise-for-dual-enrollment-students/?utm_source=rss&utm_medium=rss&utm_campaign=in-california-work-based-learning-on-the-rise-for-dual-enrollment-students",
+      "labels": [
+        "COMMUNITY COLLEGE"
+      ],
+      "score": 27
+    },
+    {
+      "id": "8835f3eb4b5ca12a",
+      "headline": "Washington Watch: Senate passes College Transparency Act",
+      "source": "Community College Daily",
+      "date": "2026-12-17",
+      "url": "https://www.ccdaily.com/2026/12/washington-watch-senate-passes-college-transparency-act-by-unanimous-consent/?utm_source=rss&utm_medium=rss&utm_campaign=washington-watch-senate-passes-college-transparency-act-by-unanimous-consent",
+      "labels": [
+        "COMMUNITY COLLEGE"
+      ],
+      "score": 27
+    },
+    {
+      "id": "c4f06e96bb083506",
+      "headline": "First-year applications on Common App up 5% this admissions cycle",
+      "source": "Higher Ed Dive",
+      "date": "2026-12-17",
+      "url": "https://www.highereddive.com/news/first-year-applications-on-common-app-up-5-this-admissions-cycle/886251/",
+      "labels": [],
+      "score": 18
+    },
+    {
+      "id": "5edbd26e15498a8f",
+      "headline": "State Says Florida Colleges Must Remain Neutral on Politics, Social Issues",
+      "source": "Inside Higher Ed",
+      "date": "2026-12-18",
+      "url": "https://www.insidehighered.com/news/quick-takes/2026/12/18/florida-colleges-must-be-neutral-politics-social-issues",
+      "labels": [],
+      "score": 14
+    }
+  ],
+  "archive": [
+    {
+      "label": "Cycle 2026-12-18",
+      "url": "data/archive/2026-12-18.json"
+    },
+    {
+      "label": "Cycle 2026-12-16",
+      "url": "data/archive/2026-12-16.json"
+    },
+    {
+      "label": "Cycle 2026-12-15",
+      "url": "data/archive/2026-12-15.json"
+    },
+    {
+      "label": "Cycle 2026-12-12",
+      "url": "data/archive/2026-12-12.json"
+    },
+    {
+      "label": "Cycle 2026-12-10",
+      "url": "data/archive/2026-12-10.json"
+    },
+    {
+      "label": "Cycle 2026-12-08",
+      "url": "data/archive/2026-12-08.json"
+    },
+    {
+      "label": "Cycle 2026-12-04",
+      "url": "data/archive/2026-12-04.json"
+    },
+    {
+      "label": "Cycle 2026-12-03",
+      "url": "data/archive/2026-12-03.json"
+    },
+    {
+      "label": "Cycle 2026-12-01",
+      "url": "data/archive/2026-12-01.json"
+    },
+    {
+      "label": "Cycle 2026-11-27",
+      "url": "data/archive/2026-11-27.json"
+    },
+    {
+      "label": "Cycle 2026-11-25",
+      "url": "data/archive/2026-11-25.json"
+    },
+    {
+      "label": "Cycle 2026-11-23",
+      "url": "data/archive/2026-11-23.json"
+    },
+    {
+      "label": "Cycle 2026-11-20",
+      "url": "data/archive/2026-11-20.json"
+    },
+    {
+      "label": "Cycle 2026-11-18",
+      "url": "data/archive/2026-11-18.json"
+    },
+    {
+      "label": "Cycle 2026-11-16",
+      "url": "data/archive/2026-11-16.json"
+    },
+    {
+      "label": "Cycle 2026-11-13",
+      "url": "data/archive/2026-11-13.json"
+    },
+    {
+      "label": "Cycle 2026-11-11",
+      "url": "data/archive/2026-11-11.json"
+    },
+    {
+      "label": "Cycle 2026-11-09",
+      "url": "data/archive/2026-11-09.json"
+    },
+    {
+      "label": "Cycle 2026-11-06",
+      "url": "data/archive/2026-11-06.json"
+    },
+    {
+      "label": "Cycle 2026-11-04",
+      "url": "data/archive/2026-11-04.json"
+    },
+    {
+      "label": "Cycle 2026-11-02",
+      "url": "data/archive/2026-11-02.json"
+    }
+  ],
+  "items_considered": 11,
+  "feed_errors": [
+    "EDUCAUSE Student Success: <unknown>:2:1326: not well-formed (invalid token)",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Applying-Career-and-Identity-Development-Theories-in-Advising",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Connectivism-A-Learning-Theory-for-Todays-Academic-Advising",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Intrusive-Advising-101-How-to-be-Intrusive-Without-Intruding",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Intrusive-Advising",
+    "NACADA Academic Advising Today: no exact publication date: https://nacada.ksu.edu/Resources/Academic-Advising-Today/View-Articles/Key-Theories-of-Lev-Vygotsky-and-John-Dewey-Implications-for-Academic-Advising-Theory",
+    "CCRC Advising and Student Supports: no exact publication date: https://ccrc.tc.columbia.edu/publications/advising-student-supports-community-colleges.html",
+    "Massachusetts DESE Announcements: https://www.mass.gov/news/governor-healey-awards-nearly-1-million-to-expand-dual-enrollment-opportunities-for-massachusetts-high-school-students: robots.txt unavailable; monitoring skipped",
+    "Massachusetts DESE Announcements: https://www.mass.gov/news/healey-driscoll-administration-announces-historic-early-college-expansion-creating-nearly-1700-additional-seats-for-high-school-students: robots.txt disallows this resource",
+    "Massachusetts DESE Announcements: https://www.mass.gov/news/healey-driscoll-administration-awards-82-million-to-expand-early-college-programs-across-massachusetts: robots.txt disallows this resource",
+    "Massachusetts DESE Announcements: https://www.mass.gov/news/governor-healey-sets-goal-of-enrolling-100000-early-college-students-by-2036: robots.txt disallows this resource",
+    "Massachusetts DESE Early College: no matching publication links in accessible HTML",
+    "Massachusetts DHE News Releases: no matching publication links in accessible HTML",
+    "Massachusetts DHE Early College: no matching publication links in accessible HTML",
+    "The Mentor: Innovative Scholarship on Academic Advising: robots.txt unavailable; monitoring skipped",
+    "MassINC Early College Research and Policy: no matching publication links in accessible HTML"
+  ],
+  "site": {
+    "public_base_url": "https://merder.org/higher-ed-intel/",
+    "title": "Massachusetts Higher-Ed Intelligence Brief"
+  }
+}
